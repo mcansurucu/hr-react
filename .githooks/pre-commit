@@ -1,0 +1,77 @@
+#!/usr/bin/env node
+/**
+ * pre-commit git hook — bumps the patch version in package.json on every commit
+ * and re-stages package.json so the bump is part of that same commit.
+ *
+ * - Skips merge and rebase commits (no bump on merge/replayed commits).
+ * - Never blocks: exits 0 even on error, so a bump failure can't stop a commit.
+ * - No dependencies — Node only (matches the repo's hook convention).
+ *
+ * Wired up via `core.hooksPath=.githooks` (set by the `prepare` npm script on install).
+ */
+const { readFileSync, writeFileSync, existsSync } = require("node:fs");
+const { execSync, spawnSync } = require("node:child_process");
+const path = require("node:path");
+
+try {
+  const gitDir = execSync("git rev-parse --git-dir", {
+    encoding: "utf8",
+  }).trim();
+
+  // Don't bump during a merge or rebase.
+  if (
+    existsSync(path.join(gitDir, "MERGE_HEAD")) ||
+    existsSync(path.join(gitDir, "rebase-merge")) ||
+    existsSync(path.join(gitDir, "rebase-apply"))
+  ) {
+    process.exit(0);
+  }
+
+  const pkgPath = "package.json";
+  if (!existsSync(pkgPath)) process.exit(0);
+
+  const raw = readFileSync(pkgPath, "utf8");
+  const match = raw.match(/"version"\s*:\s*"(\d+)\.(\d+)\.(\d+)"/);
+  if (!match) process.exit(0);
+
+  const major = match[1];
+  const minor = match[2];
+  const patch = Number(match[3]);
+  const next = `${major}.${minor}.${patch + 1}`;
+
+  // Replace only the version line — preserve the rest of the file's formatting.
+  writeFileSync(pkgPath, raw.replace(match[0], `"version": "${next}"`));
+  execSync("git add package.json");
+  process.stderr.write(`🔖 version bumped → ${next}\n`);
+} catch {
+  // Never block the commit.
+}
+
+// i18n drift warning (non-blocking). Reports missing translations / namespaces
+// / barrel drift so they aren't forgotten; the fix is the `/i18n-sync` skill.
+// Silent when catalogs are in sync. Never blocks the commit.
+try {
+  const scan = spawnSync("node", ["scripts/i18n-scan.mjs", "--check"], {
+    encoding: "utf8",
+  });
+  if (scan.status !== 0) {
+    process.stderr.write((scan.stderr || scan.stdout || "").trim() + "\n");
+  }
+} catch {
+  // A scan failure must never block a commit.
+}
+
+// Module-docs warning (non-blocking). Warns when a src/features/* module has no
+// docs/modules entry; the fix is the `/document-module` skill. Never blocks.
+try {
+  const scan = spawnSync("node", ["scripts/docs-scan.mjs", "--check"], {
+    encoding: "utf8",
+  });
+  if (scan.status !== 0) {
+    process.stderr.write((scan.stderr || scan.stdout || "").trim() + "\n");
+  }
+} catch {
+  // A scan failure must never block a commit.
+}
+
+process.exit(0);

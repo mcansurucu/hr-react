@@ -1,0 +1,136 @@
+{
+  "status": {
+    "draft": "Draft",
+    "pending_review": "Pending review",
+    "published": "Published",
+    "paused": "Paused",
+    "closed": "Closed",
+    "rejected": "Rejected",
+    "archived": "Archived"
+  },
+  "workModel": {
+    "onsite": "On-site",
+    "hybrid": "Hybrid",
+    "remote": "Remote",
+    "field": "Field",
+    "rotational": "Rotational"
+  },
+  "seniority": {
+    "intern": "Intern",
+    "junior": "Junior",
+    "specialist": "Specialist",
+    "senior": "Senior",
+    "lead": "Lead",
+    "manager": "Manager"
+  },
+  "employmentType": {
+    "full_time": "Full-time",
+    "part_time": "Part-time",
+    "project_based": "Project-based",
+    "freelance": "Freelance",
+    "intern": "Intern",
+    "temporary": "Temporary / Seasonal",
+    "outsource": "Outsource"
+  },
+  "channel": {
+    "career_net": "Kariyer.net",
+    "linkedin": "LinkedIn",
+    "company_site": "Company site",
+    "indeed": "Indeed"
+  },
+  "hiringReason": {
+    "growth": "Growth",
+    "backfill": "Backfill",
+    "turnover": "Turnover",
+    "new_position": "New position",
+    "seasonal": "Seasonal"
+  },
+  "remaining": {
+    "days": "{count} days",
+    "daysLeft": "{count} days left",
+    "expired": "Expired"
+  },
+  "tabs": {
+    "details": "Job Details",
+    "extras": "Additional Criteria",
+    "authorized": "Authorized Users",
+    "interviews": "Interview Settings",
+    "recommended": "Recommended Candidates",
+    "history": "History"
+  },
+  "list": {
+    "title": "Jobs",
+    "openCount": "{count} open positions",
+    "create": "Create job",
+    "search": "Search jobs",
+    "allStatuses": "All statuses"
+  },
+  "table": {
+    "title": "Job title",
+    "department": "Department",
+    "owner": "Owner",
+    "status": "Status",
+    "applications": "Applications",
+    "remaining": "Time left",
+    "empty": "No matching jobs found."
+  },
+  "detail": {
+    "backToList": "Jobs",
+    "disabilityPost": "Disability post",
+    "preview": "Preview",
+    "edit": "Edit",
+    "tabsLabel": "Job detail tabs",
+    "copyUrl": "Copy link",
+    "copied": "Copied",
+    "copyUrlLabel": "Copy job link"
+  },
+  "details": {
+    "descriptionTitle": "Job description",
+    "infoTitle": "Job information",
+    "department": "Department",
+    "location": "Location",
+    "workModel": "Work model",
+    "employmentType": "Employment type",
+    "seniority": "Seniority level",
+    "owner": "Hiring owner",
+    "hiringReason": "Hiring reason",
+    "applicationCount": "Application count",
+    "deadline": "Application deadline",
+    "publishedAt": "Publish date",
+    "disabilityPost": "Disability post",
+    "channels": "Publishing channel",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "extras": {
+    "title": "Candidate criteria not shown in the post",
+    "hint": "Not shown to candidates; used only for CV scoring and matching.",
+    "empty": "No hidden criteria defined for this job."
+  },
+  "interviews": {
+    "count": "{count} interview stages, applied in order.",
+    "none": "No interviews added to this job yet.",
+    "add": "Add interview",
+    "stageActive": "Active",
+    "stageDraft": "Draft",
+    "defaultAssignee": "Default interviewer: {name}",
+    "emptyCta": "Add an interview defined in Interview Management to this job."
+  },
+  "recommended": {
+    "description": "Past applications are matched against this job's criteria.",
+    "fetch": "Fetch recommended candidates",
+    "lastStage": "Last stage: {stage}",
+    "matchPercent": "{score}%",
+    "match": "match",
+    "transfer": "Add to job",
+    "empty": "No recommended candidates yet. Click “Fetch recommended candidates” to start matching."
+  },
+  "authorized": {
+    "title": "Authorized users",
+    "hint": "Users who can view this job. Grants view access only.",
+    "add": "Add user"
+  },
+  "history": {
+    "empty": "No records yet."
+  }
+}

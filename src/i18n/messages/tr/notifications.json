@@ -1,0 +1,46 @@
+{
+  "title": "Bildirimler",
+  "unreadCount": "{count, plural, =0 {Tüm bildirimler okundu} other {# okunmamış bildirim}}",
+  "markAllRead": "Tümünü okundu işaretle",
+  "markRead": "Okundu işaretle",
+  "viewFilterAriaLabel": "Bildirim görünümü",
+  "view": {
+    "all": "Tümü",
+    "unread": "Okunmamış",
+    "action": "Aksiyonlarım"
+  },
+  "typeFilter": {
+    "all": "Tüm tipler"
+  },
+  "type": {
+    "application": "Başvurular",
+    "interview": "Mülakatlar",
+    "job": "İlanlar",
+    "contract": "Sözleşmeler",
+    "system": "Sistem"
+  },
+  "priority": {
+    "critical": "Kritik",
+    "high": "Yüksek",
+    "normal": "Normal",
+    "info": "Bilgilendirme"
+  },
+  "dateGroup": {
+    "today": "Bugün",
+    "week": "Bu hafta",
+    "earlier": "Daha önce"
+  },
+  "empty": {
+    "all": "Henüz bildiriminiz bulunmuyor.",
+    "unread": "Okunmamış bildiriminiz bulunmuyor.",
+    "action": "İşlem bekleyen bildiriminiz bulunmuyor.",
+    "filtered": "Seçilen kriterlere uygun bildirim bulunamadı."
+  },
+  "time": {
+    "justNow": "Az önce",
+    "minutesAgo": "{count} dk önce",
+    "hoursAgo": "{count} sa önce",
+    "yesterday": "Dün",
+    "daysAgo": "{count} gün önce"
+  }
+}

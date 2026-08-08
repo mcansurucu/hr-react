@@ -1,0 +1,70 @@
+{
+  "title": "System Settings",
+  "navLabel": "Settings",
+  "placeholder": "This section will be developed soon.",
+  "groups": {
+    "general": "General",
+    "management": "Management",
+    "email": "E-mail",
+    "recruitment": "Recruitment",
+    "system": "System"
+  },
+  "items": {
+    "company": {
+      "label": "Company Information",
+      "description": "Company name, logo, contact and tax details."
+    },
+    "brand": {
+      "label": "Brand & Visual Identity",
+      "description": "Color, logo and white-label appearance settings."
+    },
+    "localization": {
+      "label": "Regional & Language",
+      "description": "Default language, time zone, date and number format."
+    },
+    "permissions": {
+      "label": "Permissions",
+      "description": "Atomic actions in the system (view only)."
+    },
+    "roles": {
+      "label": "Roles",
+      "description": "Permission bundles; assigned to users as roles."
+    },
+    "users": {
+      "label": "Users",
+      "description": "System users; role and department assignments (added from the directory)."
+    },
+    "departments": {
+      "label": "Departments",
+      "description": "Organizational units and their hierarchy."
+    },
+    "smtp": {
+      "label": "SMTP Settings",
+      "description": "Mail server used to deliver outgoing e-mails."
+    },
+    "email-templates": {
+      "label": "E-mail Templates",
+      "description": "Text templates for automatically sent e-mails."
+    },
+    "interview-settings": {
+      "label": "Interview Settings",
+      "description": "Evaluation stages and interview methods."
+    },
+    "interview-results": {
+      "label": "Interview Results",
+      "description": "Definitions of interview evaluation outcomes."
+    },
+    "interview-result-codes": {
+      "label": "Interview Result Codes",
+      "description": "Result codes defined by the tenant."
+    },
+    "integrations": {
+      "label": "Integrations",
+      "description": "Manage third-party application connections."
+    },
+    "chatbot": {
+      "label": "Chatbot Management",
+      "description": "Configuration of the candidate chat bot."
+    }
+  }
+}

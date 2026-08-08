@@ -1,0 +1,27 @@
+{
+  "placeholder": "Search jobs, pages, or actions…",
+  "dialogTitle": "Global search",
+  "dialogDescription": "Search across jobs, pages, and actions.",
+  "groups": {
+    "recent": "Recently visited",
+    "jobs": "Jobs",
+    "pages": "Pages",
+    "actions": "Actions"
+  },
+  "empty": {
+    "title": "No results found.",
+    "hint": "Try a different keyword."
+  },
+  "actions": {
+    "newJob": "Create job posting",
+    "newCandidate": "Add candidate",
+    "scheduleInterview": "Schedule interview",
+    "openNotifications": "Open notifications",
+    "inviteUser": "Invite user"
+  },
+  "footer": {
+    "navigate": "Navigate",
+    "select": "Open",
+    "close": "Close"
+  }
+}

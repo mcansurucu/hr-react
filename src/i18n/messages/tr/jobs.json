@@ -1,0 +1,136 @@
+{
+  "status": {
+    "draft": "Taslak",
+    "pending_review": "Onay bekliyor",
+    "published": "Yayında",
+    "paused": "Duraklatıldı",
+    "closed": "Kapalı",
+    "rejected": "Reddedildi",
+    "archived": "Arşivlendi"
+  },
+  "workModel": {
+    "onsite": "Ofis",
+    "hybrid": "Hibrit",
+    "remote": "Uzaktan",
+    "field": "Saha",
+    "rotational": "Rotasyonlu"
+  },
+  "seniority": {
+    "intern": "Stajyer",
+    "junior": "Junior",
+    "specialist": "Uzman",
+    "senior": "Senior",
+    "lead": "Lead",
+    "manager": "Yönetici"
+  },
+  "employmentType": {
+    "full_time": "Tam zamanlı",
+    "part_time": "Yarı zamanlı",
+    "project_based": "Proje bazlı",
+    "freelance": "Freelance",
+    "intern": "Stajyer",
+    "temporary": "Geçici / Dönemsel",
+    "outsource": "Outsource"
+  },
+  "channel": {
+    "career_net": "Kariyer.net",
+    "linkedin": "LinkedIn",
+    "company_site": "Kurumsal site",
+    "indeed": "Indeed"
+  },
+  "hiringReason": {
+    "growth": "Büyüme",
+    "backfill": "Yedekleme",
+    "turnover": "Turnover",
+    "new_position": "Yeni pozisyon",
+    "seasonal": "Dönemsel"
+  },
+  "remaining": {
+    "days": "{count} gün",
+    "daysLeft": "{count} gün kaldı",
+    "expired": "Doldu"
+  },
+  "tabs": {
+    "details": "İlan Detayları",
+    "extras": "Ek Özellikler",
+    "authorized": "Yetkililer",
+    "interviews": "Mülakat Ayarları",
+    "recommended": "Önerilen Adaylar",
+    "history": "Geçmiş"
+  },
+  "list": {
+    "title": "İlanlar",
+    "openCount": "{count} açık pozisyon",
+    "create": "İlan oluştur",
+    "search": "İlan ara",
+    "allStatuses": "Tüm durumlar"
+  },
+  "table": {
+    "title": "İlan başlığı",
+    "department": "Departman",
+    "owner": "Sorumlu",
+    "status": "Durum",
+    "applications": "Başvuru",
+    "remaining": "Kalan süre",
+    "empty": "Eşleşen ilan bulunamadı."
+  },
+  "detail": {
+    "backToList": "İlanlar",
+    "disabilityPost": "Engelli ilanı",
+    "preview": "Önizleme",
+    "edit": "Düzenle",
+    "tabsLabel": "İlan detay sekmeleri",
+    "copyUrl": "Bağlantıyı kopyala",
+    "copied": "Kopyalandı",
+    "copyUrlLabel": "İlan bağlantısını kopyala"
+  },
+  "details": {
+    "descriptionTitle": "İlan açıklaması",
+    "infoTitle": "İlan bilgileri",
+    "department": "Departman",
+    "location": "Pozisyon konumu",
+    "workModel": "Çalışma modeli",
+    "employmentType": "Çalışma şekli",
+    "seniority": "Kıdem düzeyi",
+    "owner": "İşe alım sorumlusu",
+    "hiringReason": "İşe alım nedeni",
+    "applicationCount": "Başvuru sayısı",
+    "deadline": "Son başvuru",
+    "publishedAt": "Yayın tarihi",
+    "disabilityPost": "Engelli ilanı",
+    "channels": "İlan kanalı",
+    "yes": "Evet",
+    "no": "Hayır"
+  },
+  "extras": {
+    "title": "İlanda yer almayacak aday kriterleri",
+    "hint": "Adaylara gösterilmez; yalnızca CV puanlama ve eşleştirmede kullanılır.",
+    "empty": "Bu ilan için gizli kriter tanımlanmadı."
+  },
+  "interviews": {
+    "count": "{count} mülakat aşaması, sırasıyla uygulanır.",
+    "none": "Bu ilana henüz mülakat eklenmedi.",
+    "add": "Mülakat ekle",
+    "stageActive": "Aktif",
+    "stageDraft": "Taslak",
+    "defaultAssignee": "Varsayılan yetkili: {name}",
+    "emptyCta": "Mülakat Yönetimi'nde tanımlı bir mülakatı bu ilana ekleyin."
+  },
+  "recommended": {
+    "description": "Geçmiş başvurular bu ilanın kriterlerine göre eşleştirilir.",
+    "fetch": "Önerilen adayları getir",
+    "lastStage": "Son aşama: {stage}",
+    "matchPercent": "%{score}",
+    "match": "eşleşme",
+    "transfer": "İlana aktar",
+    "empty": "Henüz önerilen aday yok. Eşleştirmeyi başlatmak için “Önerilen adayları getir”e tıklayın."
+  },
+  "authorized": {
+    "title": "Yetkili kullanıcılar",
+    "hint": "Bu ilanı görüntüleyebilen kullanıcılar. Yalnızca görüntüleme yetkisi verir.",
+    "add": "Kullanıcı ekle"
+  },
+  "history": {
+    "empty": "Henüz kayıt bulunmuyor."
+  }
+}

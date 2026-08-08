@@ -1,0 +1,9 @@
+{
+  "appName": "HumanOre",
+  "search": "Search",
+  "searchAriaLabel": "Search (Command+K)",
+  "sidebarToggle": "Toggle sidebar",
+  "noRecords": "No records found.",
+  "moduleComingSoon": "This module is coming soon.",
+  "dashboardComingSoon": "The dashboard is coming soon."
+}

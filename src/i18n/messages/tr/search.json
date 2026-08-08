@@ -1,0 +1,27 @@
+{
+  "placeholder": "İlan, sayfa veya aksiyon ara…",
+  "dialogTitle": "Global arama",
+  "dialogDescription": "İlan, sayfa ve aksiyonlar arasında arama yapın.",
+  "groups": {
+    "recent": "Son ziyaret edilenler",
+    "jobs": "İlanlar",
+    "pages": "Sayfalar",
+    "actions": "Aksiyonlar"
+  },
+  "empty": {
+    "title": "Sonuç bulunamadı.",
+    "hint": "Farklı bir anahtar kelime deneyin."
+  },
+  "actions": {
+    "newJob": "Yeni ilan oluştur",
+    "newCandidate": "Yeni aday ekle",
+    "scheduleInterview": "Mülakat planla",
+    "openNotifications": "Bildirimleri aç",
+    "inviteUser": "Kullanıcı davet et"
+  },
+  "footer": {
+    "navigate": "Gezin",
+    "select": "Aç",
+    "close": "Kapat"
+  }
+}

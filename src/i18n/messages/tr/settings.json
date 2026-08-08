@@ -1,0 +1,70 @@
+{
+  "title": "Sistem Ayarları",
+  "navLabel": "Ayarlar",
+  "placeholder": "Bu bölüm yakında geliştirilecek.",
+  "groups": {
+    "general": "Genel",
+    "management": "Yönetim",
+    "email": "E-posta",
+    "recruitment": "İşe Alım",
+    "system": "Sistem"
+  },
+  "items": {
+    "company": {
+      "label": "Firma Bilgileri",
+      "description": "Firma adı, logo, iletişim ve vergi bilgileri."
+    },
+    "brand": {
+      "label": "Marka ve Görsel Kimlik",
+      "description": "Renk, logo ve white-label görünüm ayarları."
+    },
+    "localization": {
+      "label": "Bölgesel ve Dil",
+      "description": "Varsayılan dil, saat dilimi, tarih ve sayı formatı."
+    },
+    "permissions": {
+      "label": "Yetkiler",
+      "description": "Sistemdeki atomik aksiyonlar (yalnızca görüntüleme)."
+    },
+    "roles": {
+      "label": "Roller",
+      "description": "Yetki paketleri; kullanıcılara rol olarak atanır."
+    },
+    "users": {
+      "label": "Kullanıcılar",
+      "description": "Sistem kullanıcıları; rol ve departman atamaları (dizinden eklenir)."
+    },
+    "departments": {
+      "label": "Departmanlar",
+      "description": "Organizasyon birimleri ve hiyerarşisi."
+    },
+    "smtp": {
+      "label": "SMTP Ayarları",
+      "description": "Giden e-postaların iletileceği posta sunucusu."
+    },
+    "email-templates": {
+      "label": "E-posta Şablonları",
+      "description": "Otomatik gönderilen e-postaların metin şablonları."
+    },
+    "interview-settings": {
+      "label": "Mülakat Ayarları",
+      "description": "Değerlendirme aşamaları ve mülakat yöntemleri."
+    },
+    "interview-results": {
+      "label": "Mülakat Sonuçları",
+      "description": "Mülakat değerlendirme çıktılarının tanımları."
+    },
+    "interview-result-codes": {
+      "label": "Mülakat Sonuç Kodları",
+      "description": "Tenant'ın tanımladığı sonuç kodları."
+    },
+    "integrations": {
+      "label": "Entegrasyonlar",
+      "description": "Üçüncü parti uygulama bağlantılarını yönet."
+    },
+    "chatbot": {
+      "label": "Chatbot Yönetimi",
+      "description": "Aday sohbet botunun yapılandırması."
+    }
+  }
+}

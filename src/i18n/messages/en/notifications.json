@@ -1,0 +1,46 @@
+{
+  "title": "Notifications",
+  "unreadCount": "{count, plural, =0 {All notifications read} one {# unread notification} other {# unread notifications}}",
+  "markAllRead": "Mark all as read",
+  "markRead": "Mark as read",
+  "viewFilterAriaLabel": "Notification view",
+  "view": {
+    "all": "All",
+    "unread": "Unread",
+    "action": "My actions"
+  },
+  "typeFilter": {
+    "all": "All types"
+  },
+  "type": {
+    "application": "Applications",
+    "interview": "Interviews",
+    "job": "Job posts",
+    "contract": "Contracts",
+    "system": "System"
+  },
+  "priority": {
+    "critical": "Critical",
+    "high": "High",
+    "normal": "Normal",
+    "info": "Info"
+  },
+  "dateGroup": {
+    "today": "Today",
+    "week": "This week",
+    "earlier": "Earlier"
+  },
+  "empty": {
+    "all": "You have no notifications yet.",
+    "unread": "You have no unread notifications.",
+    "action": "You have no notifications awaiting action.",
+    "filtered": "No notifications match the selected criteria."
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{count, plural, one {# minute ago} other {# minutes ago}}",
+    "hoursAgo": "{count, plural, one {# hour ago} other {# hours ago}}",
+    "yesterday": "Yesterday",
+    "daysAgo": "{count, plural, one {# day ago} other {# days ago}}"
+  }
+}
