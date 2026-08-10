@@ -1,6 +1,8 @@
 {
   "title": "Sistem Ayarları",
   "navLabel": "Ayarlar",
+  "groupNavLabel": "Ayar grupları",
+  "subNavLabel": "{group} ayarları",
   "placeholder": "Bu bölüm yakında geliştirilecek.",
   "groups": {
     "general": "Genel",

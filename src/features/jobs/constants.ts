@@ -1,4 +1,11 @@
-import type { JobStatus } from "./types";
+import type {
+  EmploymentType,
+  HiringReason,
+  JobChannel,
+  JobStatus,
+  SeniorityLevel,
+  WorkModel,
+} from "./types";
 
 /** Badge tone — maps to the design-system status colors (PRD 06). */
 export type StatusTone =
@@ -26,6 +33,49 @@ export const JOB_STATUS_ORDER: JobStatus[] = [
   "closed",
   "rejected",
   "archived",
+];
+
+/** Ordered work-model list for use in filter menus. */
+export const WORK_MODEL_ORDER: WorkModel[] = [
+  "onsite",
+  "hybrid",
+  "remote",
+  "field",
+  "rotational",
+];
+
+export const EMPLOYMENT_TYPE_ORDER: EmploymentType[] = [
+  "full_time",
+  "part_time",
+  "project_based",
+  "freelance",
+  "intern",
+  "temporary",
+  "outsource",
+];
+
+export const SENIORITY_ORDER: SeniorityLevel[] = [
+  "intern",
+  "junior",
+  "specialist",
+  "senior",
+  "lead",
+  "manager",
+];
+
+export const HIRING_REASON_ORDER: HiringReason[] = [
+  "growth",
+  "backfill",
+  "turnover",
+  "new_position",
+  "seasonal",
+];
+
+export const JOB_CHANNEL_ORDER: JobChannel[] = [
+  "career_net",
+  "linkedin",
+  "company_site",
+  "indeed",
 ];
 
 /** Base of the public candidate-facing job URL (wiki 6.1.1 "nihai url"). */

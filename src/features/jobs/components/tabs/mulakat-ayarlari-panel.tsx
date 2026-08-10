@@ -16,7 +16,7 @@ export async function MulakatAyarlariPanel({ job }: { job: JobDetail }) {
   const stages = [...job.interviews].sort((a, b) => a.order - b.order);
 
   return (
-    <div className="max-w-3xl space-y-4">
+    <div className="space-y-4">
       <div className="flex items-center justify-between">
         <p className="text-muted-foreground text-sm">
           {stages.length > 0
@@ -33,10 +33,10 @@ export async function MulakatAyarlariPanel({ job }: { job: JobDetail }) {
         <ol className="space-y-3">
           {stages.map((stage) => (
             <li key={stage.id}>
-              <Card>
+              <Card className="theme-1:ring-primary/10">
                 <CardContent className="flex items-start gap-3">
                   <span
-                    className="bg-muted text-muted-foreground mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full text-xs font-medium tabular-nums"
+                    className="bg-primary text-primary-foreground mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-medium tabular-nums shadow-sm"
                     aria-hidden="true"
                   >
                     {stage.order}

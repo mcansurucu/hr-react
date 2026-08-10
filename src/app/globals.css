@@ -2,6 +2,8 @@
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
+@custom-variant theme-1 (&:is(.theme-1 *));
+@custom-variant theme-2 (&:is(.theme-2 *));
 
 :root {
   --radius: 0.5rem;
@@ -82,6 +84,98 @@
   --sidebar-ring: #7d80ff;
 }
 
+/*
+ * Theme 1 — corporate light palette generated from brand #6c5cee.
+ *
+ * Ramp: 50 #f3f1fe · 100 #ebe7fd · 200 #d4cef9 · 400 #8f7ff0 ·
+ *       500 #6c5cee · 600 #5748d4 · 800 #372d8c · 900 #2c246f
+ * Soft active nav wash uses 50; CTAs and the right-rail indicator use 500.
+ * Status colors stay semantic for a11y.
+ */
+.theme-1 {
+  --background: #f7f7fb;
+  --foreground: #2c246f;
+  --card: #ffffff;
+  --card-foreground: #2c246f;
+  --popover: #ffffff;
+  --popover-foreground: #2c246f;
+
+  --primary: #6c5cee;
+  --primary-foreground: #ffffff;
+  --secondary: #ebe7fd;
+  --secondary-foreground: #2c246f;
+  --muted: #ebe7fd;
+  --muted-foreground: #6b668f;
+  --accent: #f3f1fe;
+  --accent-foreground: #5748d4;
+
+  --success: #1a7f47;
+  --success-foreground: #ffffff;
+  --warning: #b25e09;
+  --warning-foreground: #ffffff;
+  --destructive: #c0392b;
+  --destructive-foreground: #ffffff;
+
+  --border: #ddd9f0;
+  --input: #ddd9f0;
+  --ring: #6c5cee;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #3f3f55;
+  --sidebar-primary: #6c5cee;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f3f1fe;
+  --sidebar-accent-foreground: #6c5cee;
+  --sidebar-border: #e6e4f0;
+  --sidebar-ring: #6c5cee;
+}
+
+/*
+ * Theme 2 — calm soft-dark from logo navy #2d2d5c.
+ * Surfaces stay close together (less purple layering). Primary is a muted
+ * lilac, not neon. Status colors are desaturated so badges don't shout
+ * against the indigo canvas. Theme 1 accent washes do NOT apply here.
+ */
+.theme-2 {
+  color-scheme: dark;
+  --background: #2d2d5c;
+  --foreground: #e6e4f2;
+  --card: #343468;
+  --card-foreground: #e6e4f2;
+  --popover: #343468;
+  --popover-foreground: #e6e4f2;
+
+  --primary: #a39bd6;
+  --primary-foreground: #1e1e3a;
+  --secondary: #3a3a6c;
+  --secondary-foreground: #e6e4f2;
+  --muted: #3a3a6c;
+  --muted-foreground: #9e9bb8;
+  --accent: #3f3f74;
+  --accent-foreground: #d2cee8;
+
+  /* Soft sage / sand / rose — readable, not neon */
+  --success: #8fbfa4;
+  --success-foreground: #1e1e3a;
+  --warning: #c4a87a;
+  --warning-foreground: #1e1e3a;
+  --destructive: #c49296;
+  --destructive-foreground: #1e1e3a;
+
+  --border: #434375;
+  --input: #434375;
+  --ring: #a39bd6;
+
+  --sidebar: #2a2a56;
+  --sidebar-foreground: #d2cee8;
+  --sidebar-primary: #a39bd6;
+  --sidebar-primary-foreground: #1e1e3a;
+  --sidebar-accent: #3a3a6c;
+  --sidebar-accent-foreground: #d2cee8;
+  --sidebar-border: #3a3a6c;
+  --sidebar-ring: #a39bd6;
+}
+
 @theme inline {
   /* Kontroller tek tutarlı yarıçapı paylaşır (buton, ikon, input, select). */
   --radius-sm: var(--radius);
@@ -138,5 +232,68 @@
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "tnum" 0;
+  }
+}
+
+/* TipTap placeholder (used by RichTextEditor). */
+.tiptap p.is-editor-empty:first-child::before {
+  color: var(--muted-foreground);
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Job info panel — field change flash / shine. */
+@keyframes job-field-flash {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 transparent;
+  }
+  35% {
+    transform: scale(1.015);
+    box-shadow:
+      0 0 0 3px color-mix(in oklch, var(--primary) 28%, transparent),
+      0 0 24px color-mix(in oklch, var(--primary) 22%, transparent);
+    background-color: color-mix(in oklch, var(--primary) 12%, transparent);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+@keyframes job-field-shine {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateX(120%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+.job-field-flash {
+  animation: job-field-flash 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.job-field-shine {
+  background: linear-gradient(
+    105deg,
+    transparent 35%,
+    color-mix(in oklch, var(--primary) 45%, white) 50%,
+    transparent 65%
+  );
+  animation: job-field-shine 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .job-field-flash,
+  .job-field-shine {
+    animation: none;
   }
 }

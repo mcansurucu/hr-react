@@ -3,5 +3,12 @@
   "profilePhoto": "Profile photo",
   "changePassword": "Change password",
   "language": "Language",
+  "theme": "Theme",
+  "themeOptions": {
+    "light": "Light",
+    "dark": "Dark",
+    "theme-1": "Theme 1",
+    "theme-2": "Theme 2"
+  },
   "signOut": "Sign out"
 }

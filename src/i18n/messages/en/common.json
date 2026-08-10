@@ -3,6 +3,8 @@
   "search": "Search",
   "searchAriaLabel": "Search (Command+K)",
   "sidebarToggle": "Toggle sidebar",
+  "heroCollapse": "Collapse header panel",
+  "heroExpand": "Expand header panel",
   "noRecords": "No records found.",
   "moduleComingSoon": "This module is coming soon.",
   "dashboardComingSoon": "The dashboard is coming soon."

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Bell } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { buttonVariants } from "@/components/ui/button";
+import { BrandMark } from "@/components/common/brand-mark";
 import { SidebarToggle } from "@/components/common/sidebar-toggle";
 import { UserMenu } from "@/components/common/user-menu";
 import { SearchTrigger } from "@/features/search";
@@ -22,13 +23,7 @@ export async function AppHeader() {
         aria-label={t("header.home")}
         className="focus-visible:ring-ring flex items-center gap-2 rounded-md font-medium transition-opacity outline-none hover:opacity-80 focus-visible:ring-2"
       >
-        <span
-          aria-hidden="true"
-          className="bg-primary text-primary-foreground flex size-6 items-center justify-center rounded-md text-sm"
-        >
-          H
-        </span>
-        HumanOre
+        <BrandMark />
       </Link>
 
       <div className="ml-auto flex items-center gap-2">

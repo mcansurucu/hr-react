@@ -1,0 +1,31 @@
+{
+  "filters": {
+    "participant": "Katılımcı",
+    "selectParticipant": "Seçiniz",
+    "open": "Filtreleri aç",
+    "job": "İlan",
+    "allJobs": "Tüm İlanlar"
+  },
+  "legend": {
+    "label": "Durum göstergeleri",
+    "available": "Müsait",
+    "busy": "Dolu / Görüşme",
+    "selected": "Seçili"
+  },
+  "nav": {
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "today": "Bugün"
+  },
+  "view": {
+    "label": "Görünüm",
+    "month": "Ay",
+    "week": "Hafta",
+    "day": "Gün",
+    "monthSoon": "Aylık görünüm yakında eklenecek."
+  },
+  "actions": {
+    "saveSelections": "Seçimleri Kaydet",
+    "clearSelections": "Seçimleri Temizle"
+  }
+}

@@ -61,18 +61,67 @@
   "list": {
     "title": "Jobs",
     "openCount": "{count} open positions",
+    "resultCount": "{count} results",
     "create": "Create job",
+    "filter": "Filter",
+    "filterDescription": "Narrow the job list by status, department, and other fields.",
+    "filterMultiHint": "Multi-select supported",
+    "selectedCount": "{count} selected",
+    "applyFilters": "Apply",
+    "excel": "Excel",
     "search": "Search jobs",
-    "allStatuses": "All statuses"
+    "location": "Location",
+    "workModel": "Work model",
+    "allStatuses": "All statuses",
+    "allDepartments": "All departments",
+    "allOwners": "All owners",
+    "allLocations": "All locations",
+    "allWorkModels": "All work models",
+    "allRemaining": "All remaining times",
+    "allApplications": "All applications",
+    "clearFilters": "Clear filters",
+    "pageSize": "Page size",
+    "pageSizeValue": "Show {count} records per page",
+    "pageSummary": "Showing {start}-{end} of {filtered} records (found in {total})",
+    "prevPage": "Previous page",
+    "nextPage": "Next page",
+    "remainingFilter": {
+      "gt7": "More than 7 days",
+      "btw3and7": "3–7 days",
+      "lte3": "3 days or less",
+      "expired": "Expired",
+      "none": "No deadline"
+    },
+    "applicationsFilter": {
+      "has": "With applications",
+      "none": "Without applications"
+    }
   },
   "table": {
+    "referenceNo": "Ref no.",
+    "share": "Share",
     "title": "Job title",
+    "deadline": "Application deadline",
     "department": "Department",
     "owner": "Owner",
+    "createdBy": "Created by",
     "status": "Status",
     "applications": "Applications",
+    "applicationLabel": "Apps",
     "remaining": "Time left",
-    "empty": "No matching jobs found."
+    "actionsLabel": "Actions",
+    "empty": "No matching jobs found.",
+    "actions": {
+      "copyLink": "Copy link",
+      "linkedin": "Share on LinkedIn",
+      "qr": "QR code",
+      "view": "View",
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "analytics": "Analytics",
+      "users": "Authorized users",
+      "messages": "Messages"
+    }
   },
   "detail": {
     "backToList": "Jobs",
@@ -82,11 +131,24 @@
     "tabsLabel": "Job detail tabs",
     "copyUrl": "Copy link",
     "copied": "Copied",
-    "copyUrlLabel": "Copy job link"
+    "copyUrlLabel": "Copy job link",
+    "heroDescription": "Manage the posting details for the {department} · {location} role.",
+    "refShort": "No."
   },
   "details": {
     "descriptionTitle": "Job description",
     "infoTitle": "Job information",
+    "infoSubtitle": "Core fields, authorized users, and interview summary — kept current across tabs.",
+    "sectionBasics": "Basics",
+    "sectionPublish": "Publishing & applications",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "deadlineTime": "Deadline time",
+    "manageLink": "Manage",
+    "authorizedEmpty": "No authorized users added to this job yet.",
+    "authorizedCount": "{count} authorized users",
+    "interviewsEmpty": "No interview stages added to this job yet.",
+    "interviewsSummary": "{total} stages · {active} active",
     "department": "Department",
     "location": "Location",
     "workModel": "Work model",
@@ -100,12 +162,21 @@
     "disabilityPost": "Disability post",
     "channels": "Publishing channel",
     "yes": "Yes",
-    "no": "No"
+    "no": "No",
+    "editorHint": "Format the post with headings, lists, and links.",
+    "editorPlaceholder": "Write the job description…",
+    "editorSave": "Save",
+    "editorSaved": "Saved",
+    "editorReset": "Reset"
   },
   "extras": {
     "title": "Candidate criteria not shown in the post",
     "hint": "Not shown to candidates; used only for CV scoring and matching.",
-    "empty": "No hidden criteria defined for this job."
+    "empty": "No hidden criteria defined for this job.",
+    "placeholder": "Write hidden candidate criteria…",
+    "save": "Save",
+    "saved": "Saved",
+    "reset": "Reset"
   },
   "interviews": {
     "count": "{count} interview stages, applied in order.",

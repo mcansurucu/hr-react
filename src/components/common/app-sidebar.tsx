@@ -49,7 +49,7 @@ export function AppSidebar() {
                 const active = isActivePath(pathname, item.href);
                 const label = t(item.labelKey);
                 return (
-                  <SidebarMenuItem key={item.href}>
+                  <SidebarMenuItem key={item.href} className="relative">
                     <SidebarMenuButton
                       render={<Link href={item.href} />}
                       onClick={handleNavigate}
@@ -62,13 +62,25 @@ export function AppSidebar() {
                         // same x/y in both states — it stays fixed, only the
                         // label and panel width animate. No jump.
                         "h-10 rounded-[10px] px-3 group-data-[collapsible=icon]:size-10! group-data-[collapsible=icon]:px-3!",
+                        // Default themes: filled active chip.
                         active &&
                           "data-active:bg-primary data-active:text-primary-foreground hover:bg-primary hover:text-primary-foreground",
+                        // Theme 1: soft wash + primary ink (reference design).
+                        "theme-1:data-active:bg-sidebar-accent theme-1:data-active:font-medium theme-1:data-active:text-primary theme-1:data-active:hover:bg-sidebar-accent theme-1:data-active:hover:text-primary",
+                        active &&
+                          "theme-1:hover:bg-sidebar-accent theme-1:hover:text-primary",
                       )}
                     >
                       <item.icon aria-hidden="true" />
                       <span>{label}</span>
                     </SidebarMenuButton>
+                    {/* Theme 1: vertical pill on the sidebar’s right edge. */}
+                    {active ? (
+                      <span
+                        aria-hidden="true"
+                        className="bg-primary pointer-events-none absolute top-1/2 -right-3 z-10 hidden h-7 w-1.5 -translate-y-1/2 rounded-full theme-1:block"
+                      />
+                    ) : null}
                   </SidebarMenuItem>
                 );
               })}

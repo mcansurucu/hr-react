@@ -100,3 +100,15 @@ export function getSettingsItem(
 ): SettingsItem | undefined {
   return SETTINGS_ITEMS.find((item) => item.key === key);
 }
+
+function pathMatchesItem(pathname: string, href: string): boolean {
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
+/** Aktif route’un ait olduğu ayar grubunu döner; eşleşme yoksa ilk grup. */
+export function getActiveSettingsGroup(pathname: string): SettingsGroup {
+  const match = SETTINGS_NAV.find((group) =>
+    group.items.some((item) => pathMatchesItem(pathname, item.href)),
+  );
+  return match ?? SETTINGS_NAV[0];
+}

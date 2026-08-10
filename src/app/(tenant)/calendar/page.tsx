@@ -1,5 +1,22 @@
-import { ModulePlaceholder } from "@/components/common/module-placeholder";
+import {
+  getCalendarJobs,
+  getCalendarParticipants,
+  getCalendarSlots,
+  CalendarScreen,
+} from "@/features/calendar";
 
-export default function TakvimPage() {
-  return <ModulePlaceholder title="Takvim" />;
+export default async function TakvimPage() {
+  const [participants, jobs, slots] = await Promise.all([
+    getCalendarParticipants(),
+    getCalendarJobs(),
+    getCalendarSlots(),
+  ]);
+
+  return (
+    <CalendarScreen
+      participants={participants}
+      jobs={jobs}
+      initialSlots={slots}
+    />
+  );
 }

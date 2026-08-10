@@ -1,0 +1,31 @@
+{
+  "filters": {
+    "participant": "Participant",
+    "selectParticipant": "Select",
+    "open": "Open filters",
+    "job": "Job",
+    "allJobs": "All jobs"
+  },
+  "legend": {
+    "label": "Status legend",
+    "available": "Available",
+    "busy": "Busy / Interview",
+    "selected": "Selected"
+  },
+  "nav": {
+    "prev": "Previous",
+    "next": "Next",
+    "today": "Today"
+  },
+  "view": {
+    "label": "View",
+    "month": "Month",
+    "week": "Week",
+    "day": "Day",
+    "monthSoon": "Month view is coming soon."
+  },
+  "actions": {
+    "saveSelections": "Save selections",
+    "clearSelections": "Clear selections"
+  }
+}

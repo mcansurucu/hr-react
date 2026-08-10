@@ -1,0 +1,14 @@
+{
+  "bold": "Kalın",
+  "italic": "İtalik",
+  "underline": "Altı çizili",
+  "strike": "Üstü çizili",
+  "heading2": "Başlık 2",
+  "heading3": "Başlık 3",
+  "bulletList": "Madde listesi",
+  "orderedList": "Numaralı liste",
+  "link": "Bağlantı",
+  "linkPrompt": "Bağlantı URL’si",
+  "undo": "Geri al",
+  "redo": "İleri al"
+}

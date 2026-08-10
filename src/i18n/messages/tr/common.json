@@ -3,6 +3,8 @@
   "search": "Ara",
   "searchAriaLabel": "Ara (Command+K)",
   "sidebarToggle": "Kenar çubuğunu aç/kapat",
+  "heroCollapse": "Üst paneli daralt",
+  "heroExpand": "Üst paneli genişlet",
   "noRecords": "Kayıt bulunamadı.",
   "moduleComingSoon": "Bu modül yakında geliştirilecek.",
   "dashboardComingSoon": "Dashboard yakında geliştirilecek."

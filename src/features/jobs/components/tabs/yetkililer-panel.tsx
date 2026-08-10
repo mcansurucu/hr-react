@@ -20,8 +20,8 @@ function initials(name: string): string {
 export async function YetkililerPanel({ job }: { job: JobDetail }) {
   const t = await getTranslations("jobs");
   return (
-    <Card className="max-w-2xl">
-      <CardHeader className="flex-row items-center justify-between">
+    <Card className="theme-1:ring-primary/10">
+      <CardHeader className="border-border/60 flex-row items-center justify-between border-b">
         <div>
           <CardTitle>{t("authorized.title")}</CardTitle>
           <p className="text-muted-foreground text-xs">
@@ -33,12 +33,12 @@ export async function YetkililerPanel({ job }: { job: JobDetail }) {
           {t("authorized.add")}
         </Button>
       </CardHeader>
-      <CardContent>
+      <CardContent className="pt-2">
         <ul className="divide-border divide-y">
           {job.authorizedUsers.map((user) => (
-            <li key={user.id} className="flex items-center gap-2.5 py-2.5">
+            <li key={user.id} className="flex items-center gap-2.5 py-3">
               <span
-                className="bg-muted text-muted-foreground flex size-8 shrink-0 items-center justify-center rounded-full text-xs font-medium"
+                className="bg-primary/10 text-primary flex size-9 shrink-0 items-center justify-center rounded-full text-xs font-medium"
                 aria-hidden="true"
               >
                 {initials(user.name)}

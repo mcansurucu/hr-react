@@ -52,10 +52,10 @@ export function DataTable<T>({
   const lastIndex = columns.length - 1;
 
   return (
-    <div className="bg-card overflow-hidden rounded-xl border">
+    <div className="bg-card theme-1:border-primary/15 overflow-hidden rounded-xl border">
       <Table>
         <TableHeader>
-          <TableRow className="bg-muted/60 hover:bg-muted/60 border-b">
+          <TableRow className="bg-muted/60 hover:bg-muted/60 theme-1:bg-primary/5 theme-1:hover:bg-primary/5 border-b">
             {columns.map((col, i) => (
               <TableHead
                 key={col.id}
@@ -77,7 +77,11 @@ export function DataTable<T>({
             <TableRow
               key={getRowId(row)}
               onClick={onRowClick ? () => onRowClick(row) : undefined}
-              className={cn(onRowClick && "cursor-pointer")}
+              className={cn(
+                onRowClick && "cursor-pointer",
+                // Theme 1: clearer row hover wash from brand primary.
+                "theme-1:hover:bg-primary/10!",
+              )}
             >
               {columns.map((col, i) => (
                 <TableCell

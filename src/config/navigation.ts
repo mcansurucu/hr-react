@@ -14,7 +14,7 @@ import {
  * Keys under the `nav` i18n namespace (messages/*.json). Kept in sync with that
  * namespace; the `nav` prefix is applied by the consumer's useTranslations("nav").
  */
-type NavKey =
+export type NavKey =
   | "home"
   | "calendar"
   | "jobs"
@@ -46,3 +46,9 @@ export const MAIN_NAV: NavItem[] = [
   { labelKey: "contracts", href: "/contracts", icon: ScrollText },
   { labelKey: "settings", href: "/settings", icon: Settings },
 ];
+
+export function getNavItem(key: NavKey): NavItem {
+  const item = MAIN_NAV.find((entry) => entry.labelKey === key);
+  if (!item) throw new Error(`Unknown nav key: ${key}`);
+  return item;
+}

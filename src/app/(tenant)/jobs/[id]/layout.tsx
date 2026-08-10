@@ -1,7 +1,13 @@
 import { notFound } from "next/navigation";
 import { PageContainer } from "@/components/common/page-container";
 import { PageTransition } from "@/components/common/page-transition";
-import { getJobById, JobDetailHeader, JobDetailTabs } from "@/features/jobs";
+import {
+  getJobById,
+  JobDetailHeader,
+  JobDetailLiveProvider,
+  JobDetailTabs,
+  JobInfoPanel,
+} from "@/features/jobs";
 
 export default async function JobDetailLayout({
   children,
@@ -19,14 +25,23 @@ export default async function JobDetailLayout({
 
   return (
     <PageContainer>
-      <JobDetailHeader job={job} />
-      <div className="mt-6">
-        <JobDetailTabs jobId={job.id} />
-      </div>
-      {/* Header + tabs persist; only the panel transitions on tab change. */}
-      <PageTransition keyBy="path">
-        <div className="pt-6">{children}</div>
-      </PageTransition>
+      <JobDetailLiveProvider key={job.id} job={job}>
+        <JobDetailHeader />
+        <div className="mt-5">
+          <JobDetailTabs jobId={job.id} />
+        </div>
+        {/* Header + tabs + info panel persist; only the main pane transitions. */}
+        <div className="grid gap-5 pt-5 lg:grid-cols-3">
+          <div className="min-w-0 lg:col-span-2">
+            <PageTransition keyBy="path">{children}</PageTransition>
+          </div>
+          <aside className="min-w-0">
+            <div className="lg:sticky lg:top-20">
+              <JobInfoPanel />
+            </div>
+          </aside>
+        </div>
+      </JobDetailLiveProvider>
     </PageContainer>
   );
 }

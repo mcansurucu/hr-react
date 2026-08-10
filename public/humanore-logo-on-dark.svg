@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="katman_2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 553.2 134.8">
+  <!-- Generator: Adobe Illustrator 30.3.0, SVG Export Plug-In . SVG Version: 2.1.3 Build 182)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill: none;
+      }
+
+      .st2 {
+        fill: url(#Adsız_degrade_10);
+      }
+
+      .st3 {
+        fill: #f0eef8;
+      }
+
+      .st4 {
+        fill: url(#Adsız_degrade_4);
+      }
+
+      .st5 {
+        fill: url(#Adsız_degrade_3);
+      }
+
+      .st6 {
+        fill: url(#Adsız_degrade_2);
+      }
+
+      .st7 {
+        fill: url(#Adsız_degrade_9);
+      }
+
+      .st8 {
+        fill: url(#Adsız_degrade_8);
+      }
+
+      .st9 {
+        fill: url(#Adsız_degrade_5);
+      }
+
+      .st10 {
+        fill: url(#Adsız_degrade_7);
+      }
+
+      .st11 {
+        fill: url(#Adsız_degrade_6);
+      }
+
+      .st12 {
+        fill: url(#Adsız_degrade);
+      }
+
+      .st13 {
+        clip-path: url(#clippath-11);
+      }
+
+      .st14 {
+        clip-path: url(#clippath-10);
+      }
+
+      .st15 {
+        clip-path: url(#clippath-12);
+      }
+
+      .st16 {
+        clip-path: url(#clippath-1);
+      }
+
+      .st17 {
+        clip-path: url(#clippath-3);
+      }
+
+      .st18 {
+        clip-path: url(#clippath-4);
+      }
+
+      .st19 {
+        clip-path: url(#clippath-2);
+      }
+
+      .st20 {
+        clip-path: url(#clippath-7);
+      }
+
+      .st21 {
+        clip-path: url(#clippath-6);
+      }
+
+      .st22 {
+        clip-path: url(#clippath-9);
+      }
+
+      .st23 {
+        clip-path: url(#clippath-8);
+      }
+
+      .st24 {
+        clip-path: url(#clippath-5);
+      }
+
+      .st25 {
+        fill: #fff;
+        stroke: #000;
+      }
+
+      .st25, .st1 {
+        stroke-miterlimit: 10;
+      }
+
+      .st1 {
+        stroke: #1f1f1d;
+        stroke-width: .1px;
+      }
+
+      .st26 {
+        fill: #010202;
+      }
+
+      .st27 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st0" x="-8.8" y="-12.4" width="568" height="165"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="st0" x="-163.6" y="-178.2" width="852.6" height="480.1"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <path class="st0" d="M44.1,69.6c0,3.1,17.4,4.6,21.1,4.9,1.3.1,3.2.2,5.5-.2.9-.2,2.6-.7,6-1.8,3.4-1.1,5.1-1.7,5.2-2.5.2-1.3-1.4-2.4-1.5-2.6-.9-.7-1.9-.9-6.1-.7-3.4.1-3.5.2-5.3.2-2.3,0-4.2-.3-5.3-.5-2.7-.4-4.6-.9-5.2-1.1-.9-.2-1.9-.3-2.9-.3-5.3,0-11.4,2.6-11.3,4.5h0,0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade" data-name="Adsız degrade" x1="-1281.6" y1="-817.9" x2="-1280.1" y2="-817.9" gradientTransform="translate(30935.6 -19642.4) scale(24.1 -24.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8af33"/>
+      <stop offset=".1" stop-color="#f8af33"/>
+      <stop offset=".2" stop-color="#f4994e"/>
+      <stop offset=".3" stop-color="#f0836b"/>
+      <stop offset=".3" stop-color="#ee757c"/>
+      <stop offset=".4" stop-color="#ee7183"/>
+      <stop offset=".7" stop-color="#ad8cb5"/>
+      <stop offset=".8" stop-color="#8f99cd"/>
+      <stop offset="1" stop-color="#8f99cd"/>
+    </linearGradient>
+    <clipPath id="clippath-3">
+      <path class="st0" d="M61.5,66.2h0,0M61.5,66.2h0,0M61.4,66.2c-.1,0-.5-.2-.9-.4.1,0,.7.3.9.4M60.6,65.8h0s0,0-.1,0c0,0,0,0,.1,0M33.6,52.4v4.1c0,.7.2,1.2.3,1.6.4,1.3,1.4,2.6,2.8,5,.2.4.7,1.1,1.4,2,.2.2.4.4.6.7,1,1,1.9,1.7,2.8,2.3,1.5,1.1,2.3,1.6,3.1,1.7,0,0,.3,0,.6,0s2.6-1.1,5.5-2.1c3.6-1.3,7.9-2.6,9.8-1.9,0,0-.1,0-.2,0-.8-.3-1.2-.2-1.9-.2-.5,0-1.2,0-2.2,0,0,0-1.3,0-2.6-.4-.4,0-.6-.2-1-.3-1-.3-1.6-.7-2.6-.7,0,0-.2,0-3.3-1.1-3.9-1.4-5.7-2.5-7.6-4.1-3.3-2.8-5.2-6.4-5.5-6.4h0s0,0,0,0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_2" data-name="Adsız degrade 2" x1="-1263.4" y1="-821.8" x2="-1261.9" y2="-821.8" gradientTransform="translate(22476.3 -14534.8) scale(17.8 -17.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8af33"/>
+      <stop offset=".5" stop-color="#f8af33"/>
+      <stop offset=".6" stop-color="#f4994e"/>
+      <stop offset=".7" stop-color="#f0836b"/>
+      <stop offset=".8" stop-color="#ee757c"/>
+      <stop offset=".9" stop-color="#ee7183"/>
+      <stop offset="1" stop-color="#ee7183"/>
+    </linearGradient>
+    <clipPath id="clippath-4">
+      <path class="st0" d="M44.4,71.4c-1.6.2-2.8.8-3.6,1.1-1.5.7-2.5,1.6-2.7,1.8-.4.7-1.2.9-1.3.9-1.6.5-2.9,6.5-3.1,8.2,0,.6,0,1.2,0,1.2v2.9c0,.7,0,1,0,1.3,0,.5,0,.6,0,1.2s0,1,0,1c.3.1,1.9-4.9,4.9-8.9,1.9-2.6,4.1-4.3,5.7-5.3.9-.5,4.8-2.6,12.2-2.8,3.5-.1,6.3.3,6.3.3,1.2.1,2.4.2,2.5.2,0,0-2.7-.3-5.1-1-.3,0-1.3-.4-2.6-.6-.2,0-.5,0-.8-.2-3-.5-2.6-.4-3.6-.6-1.5-.3-2.1-.4-3.4-.5-.2,0-.9-.1-1.8-.2-1,0-1.7,0-2.3,0s-.8,0-1.1,0c0,0,0,0,0,0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_3" data-name="Adsız degrade 3" x1="-1395.8" y1="-799.1" x2="-1394.2" y2="-799.1" gradientTransform="translate(-16139.6 -28199.2) rotate(-90) scale(20.3 -20.3)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ea506f"/>
+      <stop offset="0" stop-color="#ea506f"/>
+      <stop offset=".2" stop-color="#ec626c"/>
+      <stop offset=".4" stop-color="#ef7d68"/>
+      <stop offset="1" stop-color="#ef7d68"/>
+    </linearGradient>
+    <clipPath id="clippath-5">
+      <path class="st0" d="M33.6,59.2c0,3.8,0,5.6,0,10.8v14.3c.5-1,.7-1.8.9-2.4.3-1.2.4-1.7.8-3.2,0-.4.2-1,.6-1.7.4-.7.9-1.4,1.9-2.2,1.2-1,3-2.6,5.9-3.2.8-.1,1.4-.2,2.8-.2,2.5,0,4.5.3,5.1.4,1.4.2,2.3.5,2.3.4,0,0-1.9-.6-2.2-.7-3.6-1-4.5-1-6-1.5-3.5-1.4-6.3-3.6-6.7-4-1.6-1.6-2.4-3.2-3.5-5.3-.9-1.8-1.5-3.5-1.9-4.6,0,.7,0,1.8,0,3.1h0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_4" data-name="Adsız degrade 4" x1="-1237.4" y1="-827.4" x2="-1235.8" y2="-827.4" gradientTransform="translate(16047.1 -10636.2) scale(12.9 -12.9)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f18850"/>
+      <stop offset=".4" stop-color="#f18850"/>
+      <stop offset=".6" stop-color="#ef7c56"/>
+      <stop offset=".9" stop-color="#ec6961"/>
+      <stop offset="1" stop-color="#ec6961"/>
+    </linearGradient>
+    <clipPath id="clippath-6">
+      <path class="st0" d="M41,37.6c-1.2,0-1.8,0-2.4.2-.7.2-1.8.4-2.9,1.4-1.1,1-2,2.5-2,3.7,0,.1,0,.7,0,1.8,0,1.2,0,1.3,0,3v4.7c0,.6,1.1,4.2,7,7.8,1.5.9,3.7,2.1,6.7,3,0,0,5.3,2.5,15.2,3.2,0,0,.4,0,.4,0,0,0-.4-.1-.7-.2-.3,0-.4,0-.6,0,0,0-.2,0-.3,0-.2,0-.3,0-.4-.1-2.2-.9-3.6-1.8-3.6-1.8-.8-.5-1.2-.9-1.4-1.1-.3-.2-.5-.4-.8-.7-.6-.5-.9-.8-1.2-1.2-.2-.2-.5-.6-.8-1.4-.7-1.8-.9-3.6-1-4.2,0-1-.1-2,0-3.9,0-3.3,0-4.9,0-5.3-.2-2.7-.3-4-1.2-5.5-1.2-1.8-2.8-2.5-3.2-2.7-1-.4-1.8-.5-3.2-.6-.7,0-1.3,0-1.8,0s-1,0-1.6,0h0s0,0,0,0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_5" data-name="Adsız degrade 5" x1="-1278.9" y1="-762" x2="-1277.3" y2="-762" gradientTransform="translate(13840.2 23182.6) rotate(90) scale(18.1 -18.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbc037"/>
+      <stop offset=".2" stop-color="#fbc037"/>
+      <stop offset=".3" stop-color="#fac749"/>
+      <stop offset=".5" stop-color="#f6e58f"/>
+      <stop offset=".7" stop-color="#f5f1ab"/>
+      <stop offset="1" stop-color="#f5f1ab"/>
+    </linearGradient>
+    <clipPath id="clippath-7">
+      <path class="st0" d="M76,64.8h0s0,0,0,0M76,64.7c.2,0,1.1-.4,1.9-1.1-1.1.5-1.8,1-1.9,1.1M91,37.4c0,0-2.7,0-5,1-.8.3-1.4.8-1.4.8,0,0-.4.3-.7.7-.4.4-.7.8-.9,1.1-.4.6-.6,1-.7,1.2-.7,1.4-1,2.9-.7,9.7,0,1.5,0,2.6,0,3.6,0,.6,0,.9,0,1.1-.2,1.5-.6,2.6-.7,2.9-.3.9-.7,1.5-.8,1.8-.4.7-1,1.6-2,2.4.7-.3,1.5-.7,2.4-.9.5-.2,1.9-.5,3.5-.5,3.7,0,6.6,2.5,8.7,4.2.9.7,2,1.7,3.2,3.2.5.7,2.7,3.6,3.5,8,.3,1.8.3,3.4.3,4.1,0,2.6-.6,4.5,0,7.5,0,.3.2,1.3.4,1.3.3,0,.3-5,.3-6,0-.2,0-.7,0-1.6,0-.5,0-.9,0-1.1,0-1.1,0-2.1,0-3.5,0-2.5,0-3.2,0-8.6v-7.2c0-1.3,0-1.4,0-3.2v-2.1c0-2,0-3.4,0-4.7v-5.2c0-.9,0-1.2,0-1.9,0,0,0-.4,0-.8,0-.9-.2-2.7-1.3-4.2-.5-.8-1.1-1.2-1.4-1.4-2.1-1.6-4.6-1.6-6.3-1.6h0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_6" data-name="Adsız degrade 6" x1="-1303.1" y1="-858.6" x2="-1301.6" y2="-858.6" gradientTransform="translate(27880.3 -18258.4) scale(21.3 -21.3)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4bbfef"/>
+      <stop offset=".3" stop-color="#4bbfef"/>
+      <stop offset=".6" stop-color="#73c9e7"/>
+      <stop offset=".7" stop-color="#8dd0e2"/>
+      <stop offset=".8" stop-color="#97d3e1"/>
+      <stop offset="1" stop-color="#97d3e1"/>
+    </linearGradient>
+    <clipPath id="clippath-8">
+      <path class="st0" d="M53.9,73.9c-1.7.2-4.2.4-7.1,1.6-1.4.6-4.3,1.8-6.9,4.7-1.1,1.2-1.9,2.6-3.5,5.5-1.2,2.1-2.1,3.9-2.7,5.1v2.9c0,.9,0,1.9.6,2.8.8,1.3,2.2,1.9,2.8,2.1.5.2,1.8.7,6.4.6,1,0,2.8,0,5.1-.4,1.5-.2,2.6-.5,3.4-1.4.4-.4.8-.8.8-1.4,0-.1,0-.3.1-1.7h0c0-.9,0-1.8,0-2.2,0-1.4,0-2.1,0-2.7,0-2.1,0-1.8,0-3.7,0-.3,0-2.1,0-3.3,0,0,0-.8,0-2,0-.8,0-1.2,0-1.6.1-.8.2-1.4.6-2,.5-.8,1.3-1.1,1.5-1.2.3-.1.6-.2,1-.3.8-.2,1.4-.2,2.1-.2.7,0,1.5,0,2.2-.1,3.6-.1,7.3-.4,7.3-.4,0,0-.9-.2-6.7-.5-2.5-.1-4.1-.2-5.4-.2s-1,0-1.5,0h0s0,0,0,0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_7" data-name="Adsız degrade 7" x1="-1287.8" y1="-844.1" x2="-1286.3" y2="-844.1" gradientTransform="translate(27825.8 -18128.1) scale(21.6 -21.6)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d469a6"/>
+      <stop offset=".3" stop-color="#d469a6"/>
+      <stop offset=".6" stop-color="#ac4a96"/>
+      <stop offset="1" stop-color="#ac4a96"/>
+    </linearGradient>
+    <clipPath id="clippath-9">
+      <path class="st0" d="M73.5,66.5c-3.5.9-5.9.7-5.9.8s6,0,6.1,0h.8c.5,0,1.2,0,2.1,0,2.6.1,3.2.4,3.6.8.4.4.6,1.1.5,1.7-.2.9-1.1,1.4-1.7,1.8-.8.5-1.3.5-3.8,1,0,0-1.2.2-2.5.6-1.4.3-2.5.6-3.3.8-1.5.3-2.6.6-2.6.6,0,0-.1,0-.1,0-.2,0-.3,0-.4,0h0s0,0,.2,0c0,0,.8,0,1.3,0,0,0,.2,0,.2,0,.1,0,.2,0,.3,0s.2,0,.4,0c.4,0,.8-.1,1-.1.8,0,1.2-.2,1.7-.3,1.2-.2,1.6-.1,3.7-.3.6,0,1.3-.1,2.1-.2,1.4-.2,4.4-.5,6.3-.5s4.4,0,7.8,1.8c1.4.7,4.1,2.1,5.6,4.9,1.7,3.1,1.7,6.9,2.8,12.5,0,.2.2,1,.3,1,.1,0,0-1.6,0-4.1,0-2,.1-2,0-3.5,0-1.4-.2-2.6-.3-3.2-.1-.9-.3-1.8-.4-2.3-.7-2.9-3-5.2-4.1-6.3-1.4-1.4-2.6-2.1-4.8-3.5-1.9-1.2-3.3-1.8-5.2-2.8,0,0-2-.9-3.6-1.3-1-.2-1.8-.3-2.2-.4-.2,0-.5,0-.8,0-2.1,0-5,.6-5,.6h0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_8" data-name="Adsız degrade 8" x1="-1262.8" y1="-357.3" x2="-1261.2" y2="-357.3" gradientTransform="translate(-3439.1 1083.5) rotate(-180) scale(2.8 -2.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#85a5d7"/>
+      <stop offset=".2" stop-color="#85a5d7"/>
+      <stop offset=".8" stop-color="#7289c4"/>
+      <stop offset="1" stop-color="#7289c4"/>
+    </linearGradient>
+    <clipPath id="clippath-10">
+      <path class="st0" d="M83.3,62.2c-2.2,0-4,.6-4.7,1-.5.3-1.2.7-1.2.7-.3.2-.3.2-.5.3-.4.2-.8.4-1.7.8-.9.4-1.3.6-1.7.7-.3.1-.6.2-.9.3,0,0,0,0-.1,0-.6.2-1.5.4-1.9.6-.5.1-1,.2-2,.2-.8,0-1.4,0-1.6,0s-.3,0-.6,0c-1.5,0-1.6-.1-1.6,0,0,0,1.7.6,3.4.6.5,0,1.1,0,1.5,0,.6,0,1.1-.1,1.2-.2,1.6-.2,3.1-.6,4.4-.8,1.8-.3,2.8-.5,4.1-.3,1,.1,1.8.4,3.1.8,1.5.5,2.6,1,3.5,1.5,1.7.8,3.2,1.7,4.4,2.4.2.1.3.2.4.2,1.2.7,2.7,1.7,4.3,3.1,0,0,.1.1.2.2,0,0,.6.5,1.1,1,.9.9,2.9,4.4,3.2,6.4,0,.2,0,1,.2,1s0,0,0,0c0-.2,1.2-6.1-3.6-12.9-2.5-3.6-6.4-6.4-10-7.1-1.2-.2-2.5-.3-2.8-.3h0,0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_9" data-name="Adsız degrade 9" x1="-1290.5" y1="-843.6" x2="-1289" y2="-843.6" gradientTransform="translate(29322.5 -19051.1) scale(22.7 -22.7)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c6b2d7"/>
+      <stop offset=".3" stop-color="#c6b2d7"/>
+      <stop offset=".3" stop-color="#c0b1d7"/>
+      <stop offset=".5" stop-color="#b0afd8"/>
+      <stop offset=".6" stop-color="#96add9"/>
+      <stop offset=".7" stop-color="#72a9da"/>
+      <stop offset=".8" stop-color="#5ea7dc"/>
+      <stop offset="1" stop-color="#5ea7dc"/>
+    </linearGradient>
+    <clipPath id="clippath-11">
+      <path class="st0" d="M81.4,73.1c-.7,0-1.7.2-3.7.3-.5,0-.7,0-2.4.2-1.4,0-2.9.2-4,.3-.8,0-1.4.2-1.8.2-1.1.1-1.6.4-2.7.5-.3,0-.7,0-.7,0,0,0,.8,0,1.8,0,.1,0,.4,0,.7,0h.3c.8,0,2.9,0,3.7,0,2.3,0,3.5.1,4.6.6.7.3,2.6,1,3.3,2.8.4.9.4,1.9.3,3.9,0,.6,0,.3,0,2.1,0,1.7,0,1.9-.1,3.5,0,.9,0,1,0,2.1,0,1.3,0,1.9,0,2.1,0,.9,0,1.5,0,2.2,0,1.2,0,1.4.2,1.7.2.7.5,1.2.6,1.4.5.7,1.1,1.1,1.3,1.2.4.3,1.2.7,3.8.9.9,0,.8,0,4.2,0,1.2,0,1.7,0,2.5,0,.3,0,1.6,0,3.2-.4.6-.1.9-.2,1.2-.4.2-.1,1.6-.8,2.1-2.2.1-.3.2-.7.2-.9.1-.6.2-1.1.2-1.3,0-.3,0-.3,0-1s0-.6,0-1.1c0-1.1,0-1.3,0-2,0,0,0-.3,0-.7v-.7c0-.2,0-.4,0-.5,0-.5,0-.9,0-1.2s0-.6,0-1v-1.3c0-.4-.7-4-4.4-7.4-1.6-1.4-3-2.2-3.6-2.4-1.9-.9-3.4-1.2-4.3-1.4,0,0-1.6-.3-4-.3s-1.5,0-2.4,0h0Z"/>
+    </clipPath>
+    <linearGradient id="Adsız_degrade_10" data-name="Adsız degrade 10" x1="-1321.2" y1="-864.5" x2="-1319.6" y2="-864.5" gradientTransform="translate(28901 -18777.2) scale(21.8 -21.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a29acb"/>
+      <stop offset=".2" stop-color="#a29acb"/>
+      <stop offset=".4" stop-color="#6a7ab9"/>
+      <stop offset=".6" stop-color="#3e62ab"/>
+      <stop offset="1" stop-color="#3e62ab"/>
+    </linearGradient>
+    <clipPath id="clippath-12">
+      <rect class="st0" x="-163.6" y="-178.2" width="851.5" height="480.3"/>
+    </clipPath>
+  </defs>
+  <g class="st27">
+    <g class="st16">
+      <path class="st3" d="M124.1,134.6H10.4c-5.7,0-10.4-4.7-10.4-10.4V10.5C0,4.8,4.7.1,10.4.1h113.7c5.7,0,10.4,4.7,10.4,10.4v113.7c0,5.7-4.7,10.4-10.4,10.4"/>
+    </g>
+    <g class="st19">
+      <rect class="st12" x="44" y="65.1" width="38" height="9.7"/>
+    </g>
+    <g class="st17">
+      <rect class="st6" x="33.6" y="52.4" width="27.9" height="17.5"/>
+    </g>
+    <g class="st18">
+      <rect class="st5" x="38.1" y="64.7" width="22.7" height="33.3" transform="translate(-35.9 123.4) rotate(-84.9)"/>
+    </g>
+    <g class="st24">
+      <rect class="st4" x="33.6" y="56.2" width="20.3" height="28.2"/>
+    </g>
+    <g class="st21">
+      <rect class="st9" x="27.8" y="31.5" width="40.9" height="40.9" transform="translate(-22 42.3) rotate(-39.2)"/>
+    </g>
+    <g class="st20">
+      <rect class="st11" x="60.2" y="37.2" width="55.7" height="53.6" transform="translate(-18.4 86.6) rotate(-48)"/>
+    </g>
+    <g class="st23">
+      <rect class="st10" x="29.7" y="67.5" width="41.7" height="38" transform="translate(-33.9 32.6) rotate(-27.2)"/>
+    </g>
+    <g class="st22">
+      <rect class="st8" x="68.6" y="62" width="29" height="35.1" transform="translate(-.3 158.8) rotate(-87.3)"/>
+    </g>
+    <g class="st14">
+      <rect class="st7" x="62" y="54.7" width="41.7" height="35.4" transform="translate(-24.7 49) rotate(-28.9)"/>
+    </g>
+    <g class="st13">
+      <rect class="st2" x="64.2" y="65.2" width="37.8" height="41.8" transform="translate(-29.5 126.7) rotate(-65.8)"/>
+    </g>
+    <line class="st1" x1="32.5" y1="36.4" x2="32.5" y2="36.4"/>
+    <g class="st15">
+      <path class="st26" d="M453.1,100.7c-14.3,0-25.5-11.4-25.5-25.7s11.2-25.7,25.5-25.7,25.5,11.4,25.5,25.7-11.2,25.7-25.5,25.7M453.1,104.3c16.7,0,29.9-13.3,29.9-29.9s-13.1-29.9-29.9-29.9-29.9,13.3-29.9,29.9,13.1,29.9,29.9,29.9"/>
+      <path class="st26" d="M496.1,69.9v-8.3h-4.2v42.4h4.2v-23.6c0-10.9,6.9-15.4,14.2-15.4v-4.1c-5.8,0-11.3,2.2-14.1,8.9"/>
+      <path class="st26" d="M533.1,65.5c8,0,15,5.5,15.9,15.5h-32.7c.8-9.1,7.6-15.5,16.8-15.5M533.1,61.6c-12.5,0-21.1,9.3-21.1,21.3s8.9,21.3,21.4,21.3,14.4-3.7,17.7-9.2l-3.6-2.1c-2.4,4.3-7.4,7.4-14.1,7.4s-16.3-6-17.2-15.2h36.9c0-.7,0-1.3,0-1.9,0-11.2-7.7-21.4-20.1-21.4"/>
+      <polygon class="st26" points="183.2 44.5 183.2 67.3 164.6 67.3 164.6 44.5 151 44.5 151 104.1 164.6 104.1 164.6 80.4 183.2 80.4 183.2 104.1 196.8 104.1 196.8 44.5 183.2 44.5"/>
+      <path class="st26" d="M232.1,61.5v22.6c0,5.9-3.1,8.5-7.7,8.5s-7.2-2.4-7.2-7.5v-23.6h-12.4v25.4c0,11.2,7.1,17.1,15.4,17.1s9.6-2,11.8-5.1v3.9h12.4v-41.4h-12.4,0Z"/>
+      <path class="st26" d="M300.7,61.6c-5.9,0-9.6,2.2-12,5.5-2.3-3.5-5.9-5.5-10.8-5.5s-9.2,2.2-11.1,5v-3.8h-12.4v41.3h12.4v-23.3c0-4.9,2.3-7.8,6.4-7.8s5.9,2.6,5.9,6.8v24.3h12.4v-23.3c0-4.9,2.3-7.8,6.4-7.8s5.9,2.6,5.9,6.8v24.3h12.4v-25.4c0-10.3-6.2-17.1-15.7-17.1"/>
+      <path class="st26" d="M343.5,93.1c-5.6,0-9.7-3.8-9.7-9.9s4.1-9.9,9.7-9.9,9.7,3.8,9.7,9.9-4.1,9.9-9.7,9.9M353.2,62.8v3.8c-2.7-3.1-6.7-5-12.1-5-10.7,0-19.5,9.4-19.5,21.5s8.8,21.5,19.5,21.5,9.5-1.9,12.1-5v3.8h12.2v-40.8h-12.2Z"/>
+      <path class="st26" d="M400,61.5c-5.5,0-9.6,2-11.8,5.1v-3.9h-12.4v41.4h12.4v-22.6c0-5.9,3.1-8.5,7.7-8.5s7.2,2.4,7.2,7.5v23.6h12.4v-25.4c0-11.2-7.1-17.1-15.5-17.1"/>
+    </g>
+  </g>
+  <path class="st25" d="M-36.3-96.6"/>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "home": {
+    "description": "See an overview of your hiring pipeline and priority work from here."
+  },
+  "calendar": {
+    "description": "View your interview and event calendar and track scheduled meetings."
+  },
+  "jobs": {
+    "description": "Manage open positions, create job posts, and track their status."
+  },
+  "applications": {
+    "description": "Review incoming applications and manage candidates in process."
+  },
+  "candidates": {
+    "description": "Review filter results, select candidates, and quickly assign them to matching jobs."
+  },
+  "reports": {
+    "description": "Explore hiring metrics and performance reports."
+  },
+  "contracts": {
+    "description": "Track offer and contract workflows."
+  },
+  "settings": {
+    "description": "Manage company, user, permission, and system preferences."
+  }
+}

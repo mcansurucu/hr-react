@@ -1,0 +1,26 @@
+{
+  "home": {
+    "description": "İşe alım süreçlerinizin özetine ve öncelikli işlerinize buradan ulaşın."
+  },
+  "calendar": {
+    "description": "Mülakat ve etkinlik takviminizi görüntüleyin, planlı görüşmeleri takip edin."
+  },
+  "jobs": {
+    "description": "Açık pozisyonları yönetin, ilanları oluşturun ve durumlarını takip edin."
+  },
+  "applications": {
+    "description": "Gelen başvuruları inceleyin ve süreçteki adayları yönetin."
+  },
+  "candidates": {
+    "description": "Filtre sonuçlarını inceleyin, adayları seçin ve uygun ilanlara hızlıca atayın."
+  },
+  "reports": {
+    "description": "İşe alım metriklerini ve performans raporlarını inceleyin."
+  },
+  "contracts": {
+    "description": "Teklif ve sözleşme süreçlerini takip edin."
+  },
+  "settings": {
+    "description": "Şirket, kullanıcı, yetki ve sistem tercihlerini yönetin."
+  }
+}

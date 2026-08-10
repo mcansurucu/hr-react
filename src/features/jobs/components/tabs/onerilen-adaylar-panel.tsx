@@ -29,7 +29,7 @@ async function CandidateRow({
   return (
     <li className="flex items-center gap-3 py-3">
       <span
-        className="bg-muted text-muted-foreground flex size-9 shrink-0 items-center justify-center rounded-full text-xs font-medium"
+        className="bg-primary/10 text-primary flex size-9 shrink-0 items-center justify-center rounded-full text-xs font-medium"
         aria-hidden="true"
       >
         {initials(candidate.name)}
@@ -74,7 +74,7 @@ export async function OnerilenAdaylarPanel({ job }: { job: JobDetail }) {
   );
 
   return (
-    <div className="max-w-3xl space-y-4">
+    <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="text-muted-foreground text-sm">
           {t("recommended.description")}
@@ -86,7 +86,7 @@ export async function OnerilenAdaylarPanel({ job }: { job: JobDetail }) {
       </div>
 
       {candidates.length > 0 ? (
-        <Card>
+        <Card className="theme-1:ring-primary/10">
           <CardContent>
             <ul className="divide-border divide-y">
               {candidates.map((candidate) => (

@@ -1,6 +1,8 @@
 {
   "title": "System Settings",
   "navLabel": "Settings",
+  "groupNavLabel": "Settings groups",
+  "subNavLabel": "{group} settings",
   "placeholder": "This section will be developed soon.",
   "groups": {
     "general": "General",

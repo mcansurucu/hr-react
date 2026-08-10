@@ -61,18 +61,67 @@
   "list": {
     "title": "İlanlar",
     "openCount": "{count} açık pozisyon",
+    "resultCount": "{count} sonuç",
     "create": "İlan oluştur",
+    "filter": "Filtrele",
+    "filterDescription": "İlan listesini durum, departman ve diğer alanlara göre daraltın.",
+    "filterMultiHint": "Çoklu seçim desteklenir",
+    "selectedCount": "{count} seçili",
+    "applyFilters": "Uygula",
+    "excel": "Excel",
     "search": "İlan ara",
-    "allStatuses": "Tüm durumlar"
+    "location": "Lokasyon",
+    "workModel": "Çalışma modeli",
+    "allStatuses": "Tüm durumlar",
+    "allDepartments": "Tüm departmanlar",
+    "allOwners": "Tüm sorumlular",
+    "allLocations": "Tüm lokasyonlar",
+    "allWorkModels": "Tüm çalışma modelleri",
+    "allRemaining": "Tüm kalan süreler",
+    "allApplications": "Tüm başvurular",
+    "clearFilters": "Filtreleri temizle",
+    "pageSize": "Sayfa boyutu",
+    "pageSizeValue": "Sayfada {count} kayıt göster",
+    "pageSummary": "{filtered} kayıttan {start}-{end} arasındaki kayıtlar gösteriliyor ({total} kayıt içerisinden bulunan)",
+    "prevPage": "Önceki sayfa",
+    "nextPage": "Sonraki sayfa",
+    "remainingFilter": {
+      "gt7": "7 günden fazla",
+      "btw3and7": "3–7 gün",
+      "lte3": "3 gün veya az",
+      "expired": "Süresi dolmuş",
+      "none": "Süre yok"
+    },
+    "applicationsFilter": {
+      "has": "Başvurusu olan",
+      "none": "Başvurusu olmayan"
+    }
   },
   "table": {
+    "referenceNo": "Ref Num",
+    "share": "Paylaş",
     "title": "İlan başlığı",
+    "deadline": "Son başvuru tarihi",
     "department": "Departman",
     "owner": "Sorumlu",
+    "createdBy": "Oluşturan",
     "status": "Durum",
-    "applications": "Başvuru",
+    "applications": "Başvuru sayısı",
+    "applicationLabel": "Başvuru",
     "remaining": "Kalan süre",
-    "empty": "Eşleşen ilan bulunamadı."
+    "actionsLabel": "İşlemler",
+    "empty": "Eşleşen ilan bulunamadı.",
+    "actions": {
+      "copyLink": "Bağlantıyı kopyala",
+      "linkedin": "LinkedIn’de paylaş",
+      "qr": "QR kod",
+      "view": "Görüntüle",
+      "edit": "Düzenle",
+      "duplicate": "Çoğalt",
+      "analytics": "Analitik",
+      "users": "Yetkililer",
+      "messages": "Mesajlar"
+    }
   },
   "detail": {
     "backToList": "İlanlar",
@@ -82,11 +131,24 @@
     "tabsLabel": "İlan detay sekmeleri",
     "copyUrl": "Bağlantıyı kopyala",
     "copied": "Kopyalandı",
-    "copyUrlLabel": "İlan bağlantısını kopyala"
+    "copyUrlLabel": "İlan bağlantısını kopyala",
+    "heroDescription": "{department} · {location} pozisyonu için ilan detaylarını yönetin.",
+    "refShort": "No"
   },
   "details": {
     "descriptionTitle": "İlan açıklaması",
     "infoTitle": "İlan bilgileri",
+    "infoSubtitle": "Temel alanlar, yetkililer ve mülakat özeti — tüm sekmelerde güncel kalır.",
+    "sectionBasics": "Temel bilgiler",
+    "sectionPublish": "Yayın ve başvuru",
+    "publish": "Yayına al",
+    "unpublish": "Yayından kaldır",
+    "deadlineTime": "Son başvuru saati",
+    "manageLink": "Yönet",
+    "authorizedEmpty": "Bu ilana henüz yetkili kullanıcı eklenmedi.",
+    "authorizedCount": "{count} yetkili kullanıcı",
+    "interviewsEmpty": "Bu ilana henüz mülakat aşaması eklenmedi.",
+    "interviewsSummary": "{total} aşama · {active} aktif",
     "department": "Departman",
     "location": "Pozisyon konumu",
     "workModel": "Çalışma modeli",
@@ -100,12 +162,21 @@
     "disabilityPost": "Engelli ilanı",
     "channels": "İlan kanalı",
     "yes": "Evet",
-    "no": "Hayır"
+    "no": "Hayır",
+    "editorHint": "Başlık, liste ve bağlantı ile ilan metnini biçimlendirin.",
+    "editorPlaceholder": "İlan açıklamasını yazın…",
+    "editorSave": "Kaydet",
+    "editorSaved": "Kaydedildi",
+    "editorReset": "Geri al"
   },
   "extras": {
     "title": "İlanda yer almayacak aday kriterleri",
     "hint": "Adaylara gösterilmez; yalnızca CV puanlama ve eşleştirmede kullanılır.",
-    "empty": "Bu ilan için gizli kriter tanımlanmadı."
+    "empty": "Bu ilan için gizli kriter tanımlanmadı.",
+    "placeholder": "Gizli aday kriterlerini yazın…",
+    "save": "Kaydet",
+    "saved": "Kaydedildi",
+    "reset": "Geri al"
   },
   "interviews": {
     "count": "{count} mülakat aşaması, sırasıyla uygulanır.",

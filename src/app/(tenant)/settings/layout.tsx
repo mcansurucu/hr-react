@@ -1,21 +1,26 @@
 import { getTranslations } from "next-intl/server";
 import { PageContainer } from "@/components/common/page-container";
+import { PageHero } from "@/components/common/page-hero";
 import { PageTransition } from "@/components/common/page-transition";
-import { SettingsNav } from "@/features/settings";
+import { SettingsGroupTabs, SettingsNav } from "@/features/settings";
 
 export default async function SettingsLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const t = await getTranslations("settings");
+  const t = await getTranslations();
 
   return (
     <PageContainer>
-      <h1 className="mb-5 text-lg font-medium">{t("title")}</h1>
-      <div className="flex flex-col gap-6 md:flex-row md:gap-8">
-        {/* The two-pane shell persists; only the content pane transitions on
-            sub-navigation (keyed by full path). */}
+      <PageHero
+        iconKey="settings"
+        title={t("settings.title")}
+        description={t("pageHero.settings.description")}
+      />
+      {/* Level 1: groups. Level 2: items within the active group. */}
+      <SettingsGroupTabs />
+      <div className="flex flex-col gap-5 md:flex-row md:gap-8">
         <SettingsNav />
         <div className="min-w-0 flex-1">
           <PageTransition keyBy="path">{children}</PageTransition>

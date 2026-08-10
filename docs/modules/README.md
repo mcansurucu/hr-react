@@ -14,6 +14,7 @@ Per-module **"how it works"** engineering documentation — the developer-facing
 
 | Module        | Feature         | Doc                                  | Route            | Status |
 | ------------- | --------------- | ------------------------------------ | ---------------- | ------ |
+| Calendar      | `calendar`      | [CALENDAR.md](CALENDAR.md)           | `/calendar`      | static |
 | Job Posts     | `jobs`          | [JOB_POSTS.md](JOB_POSTS.md)         | `/jobs`          | static |
 | Notifications | `notifications` | [NOTIFICATIONS.md](NOTIFICATIONS.md) | `/notifications` | static |
 | Settings      | `settings`      | [SETTINGS.md](SETTINGS.md)           | `/settings`      | static |
