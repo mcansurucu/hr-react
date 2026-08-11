@@ -1,0 +1,59 @@
+{
+  "title": "Takvim",
+  "eyebrow": "İşe alım planlama",
+  "subtitle": "Mülakatları ve ilan bazlı müsaitlikleri planlayın.",
+  "legend": {
+    "label": "Gösterge",
+    "interview": "Mülakat",
+    "interviewHint": "Planlanmış görüşmeler",
+    "availability": "Müsaitlik",
+    "availabilityHint": "Adaylara açık aralıklar"
+  },
+  "controls": {
+    "prev": "Önceki dönem",
+    "next": "Sonraki dönem",
+    "today": "Bugün"
+  },
+  "views": {
+    "label": "Takvim görünümü",
+    "month-grid": "Ay",
+    "week": "Hafta",
+    "day": "Gün"
+  },
+  "range": {
+    "week": "{startDay} - {endDay} {month} {year}"
+  },
+  "filters": {
+    "job": "İlan filtresi"
+  },
+  "jobFilter": {
+    "all": "Tüm İlanlar"
+  },
+  "actions": {
+    "addAvailability": "Müsaitlik Ekle",
+    "saveSelections": "Seçimleri Kaydet",
+    "clearSelections": "Seçimleri Temizle"
+  },
+  "events": {
+    "available": "Müsait"
+  },
+  "availability": {
+    "title": "İlan bazlı müsaitlik",
+    "description": "Seçtiğiniz tarih ve saat aralığını adaylara açık müsaitlik olarak kaydedin.",
+    "startDate": "Başlangıç tarihi",
+    "endDate": "Bitiş tarihi",
+    "startTime": "Başlangıç saati",
+    "endTime": "Bitiş saati",
+    "allDay": "Tüm gün",
+    "allDayHint": "Takvim çalışma saatleri boyunca (07:00–18:00) müsait görünür.",
+    "jobs": "İlanlar",
+    "jobsHint": "Varsayılan tüm ilanlar. İsterseniz yalnızca seçili ilanlara açın.",
+    "cancel": "Vazgeç",
+    "submit": "Müsaitlik oluştur",
+    "errors": {
+      "endBeforeStart": "Bitiş tarihi başlangıçtan önce olamaz.",
+      "endTimeBeforeStart": "Bitiş saati başlangıçtan sonra olmalıdır.",
+      "jobsRequired": "En az bir ilan seçin."
+    }
+  }
+}

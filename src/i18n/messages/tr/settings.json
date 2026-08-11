@@ -1,5 +1,6 @@
 {
   "title": "Sistem Ayarları",
+  "description": "Tenant yapılandırması, roller ve işe alım varsayılanları.",
   "navLabel": "Ayarlar",
   "placeholder": "Bu bölüm yakında geliştirilecek.",
   "groups": {

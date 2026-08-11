@@ -1,0 +1,38 @@
+{
+  "title": "Anasayfa",
+  "eyebrow": "Özet",
+  "subtitle": "İşe alım süreçlerinizin özeti — son 30 gün.",
+  "trend": "{direction} {percent}%",
+  "trendDirection": {
+    "up": "Artış",
+    "down": "Azalış"
+  },
+  "formats": {
+    "days": "{count}g",
+    "minutes": "{count}dk",
+    "percent": "%{count}"
+  },
+  "charts": {
+    "dayLabel": "Gün {day}",
+    "applications": {
+      "title": "Başvuru Analizi",
+      "series": "Başvuru",
+      "ariaLabel": "Son 30 günde günlük başvuru sayısı çubuk grafiği"
+    },
+    "interviews": {
+      "title": "Mülakat Analizi",
+      "series": "Mülakat",
+      "ariaLabel": "Son 30 günde günlük mülakat sayısı çubuk grafiği"
+    }
+  },
+  "metrics": {
+    "newApplications": "Yeni başvurular",
+    "activeApplications": "Aktif başvurular",
+    "offerPending": "Teklifte bekleyen",
+    "avgTimeToHire": "Ort. işe alım süresi",
+    "upcomingInterviews": "Yaklaşan mülakatlar",
+    "completedInterviews": "Tamamlanan mülakatlar",
+    "noShowRate": "Katılmama oranı",
+    "avgInterviewDuration": "Ort. mülakat süresi"
+  }
+}

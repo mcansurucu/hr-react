@@ -1,13 +1,5 @@
-import { getTranslations } from "next-intl/server";
-import { ModulePlaceholder } from "@/components/common/module-placeholder";
+import { DashboardScreen } from "@/features/dashboard";
 
-export default async function AnasayfaPage() {
-  const t = await getTranslations();
-
-  return (
-    <ModulePlaceholder
-      title={t("nav.home")}
-      description={t("common.dashboardComingSoon")}
-    />
-  );
+export default function AnasayfaPage() {
+  return <DashboardScreen />;
 }

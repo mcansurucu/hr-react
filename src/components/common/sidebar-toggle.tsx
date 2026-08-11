@@ -25,9 +25,8 @@ export function SidebarToggle({ className }: { className?: string }) {
       aria-label={t("sidebarToggle")}
       aria-pressed={open}
       // size-10 + foreground matches the header's other icon buttons (search,
-      // notifications). On md+ the -ml-1 nudge lines the 16px panel icon up with
-      // the sidebar's nav-icon column (both centered at x=32).
-      className={cn("size-10 md:-ml-1", className)}
+      // notifications).
+      className={cn("size-10", className)}
     >
       <Menu className="size-5 md:hidden" aria-hidden="true" />
       <svg

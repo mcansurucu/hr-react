@@ -1,4 +1,6 @@
+import calendar from "./calendar.json";
 import common from "./common.json";
+import dashboard from "./dashboard.json";
 import header from "./header.json";
 import jobs from "./jobs.json";
 import nav from "./nav.json";
@@ -11,6 +13,17 @@ import userMenu from "./userMenu.json";
  * English message catalog — one file per namespace, merged here. Must mirror the
  * namespaces in ../tr (the canonical key shape).
  */
-const messages = { common, header, jobs, nav, notifications, search, settings, userMenu };
+const messages = {
+  calendar,
+  common,
+  dashboard,
+  header,
+  jobs,
+  nav,
+  notifications,
+  search,
+  settings,
+  userMenu,
+};
 
 export default messages;

@@ -28,18 +28,15 @@ export default async function TenantLayout({
     <SearchProvider jobs={jobs}>
       <SidebarProvider
         defaultOpen={defaultOpen}
-        className="flex-col"
         // Widen the collapsed rail so the 40px icon button keeps an equal 12px
         // gutter on both sides (matching the expanded group padding).
         style={{ "--sidebar-width-icon": "4rem" } as React.CSSProperties}
       >
-        <AppHeader />
-        <div className="flex flex-1 pt-(--header-height)">
-          <AppSidebar />
-          <SidebarInset>
-            <PageTransition>{children}</PageTransition>
-          </SidebarInset>
-        </div>
+        <AppSidebar />
+        <SidebarInset>
+          <AppHeader />
+          <PageTransition>{children}</PageTransition>
+        </SidebarInset>
       </SidebarProvider>
     </SearchProvider>
   );

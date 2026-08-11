@@ -1,9 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { BellOff, CheckCheck } from "lucide-react";
+import { Bell, BellOff, CheckCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { PageContainer } from "@/components/common/page-container";
+import { PageHeader } from "@/components/common/page-header";
 import { Button } from "@/components/ui/button";
 import {
   Select,
@@ -62,23 +63,22 @@ export function NotificationsScreen({
 
   return (
     <PageContainer>
-      <div className="mb-5 flex items-end justify-between gap-4">
-        <div>
-          <h1 className="text-lg font-medium">{t("title")}</h1>
-          <p className="text-muted-foreground text-sm">
-            {t("unreadCount", { count: unreadCount })}
-          </p>
-        </div>
-        <Button
-          variant="outline"
-          className="gap-1.5"
-          disabled={unreadCount === 0}
-          onClick={markAllRead}
-        >
-          <CheckCheck className="size-4" aria-hidden="true" />
-          {t("markAllRead")}
-        </Button>
-      </div>
+      <PageHeader
+        icon={Bell}
+        title={t("title")}
+        description={t("unreadCount", { count: unreadCount })}
+        actions={
+          <Button
+            variant="outline"
+            className="gap-1.5"
+            disabled={unreadCount === 0}
+            onClick={markAllRead}
+          >
+            <CheckCheck className="size-4" aria-hidden="true" />
+            {t("markAllRead")}
+          </Button>
+        }
+      />
 
       <div className="mb-4 flex flex-wrap items-center gap-2">
         {/* Segmented view filter */}

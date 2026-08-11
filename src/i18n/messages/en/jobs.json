@@ -63,7 +63,8 @@
     "openCount": "{count} open positions",
     "create": "Create job",
     "search": "Search jobs",
-    "allStatuses": "All statuses"
+    "allStatuses": "All statuses",
+    "showing": "{count} / {total} jobs"
   },
   "table": {
     "title": "Job title",
@@ -72,7 +73,12 @@
     "status": "Status",
     "applications": "Applications",
     "remaining": "Time left",
-    "empty": "No matching jobs found."
+    "empty": "No matching jobs found.",
+    "filterTitle": "Search title or reference…",
+    "filterDepartment": "Search department…",
+    "filterOwner": "Search owner…",
+    "applicationsLink": "View {count} applications",
+    "applicationsNone": "No applications"
   },
   "detail": {
     "backToList": "Jobs",
@@ -86,6 +92,11 @@
   },
   "details": {
     "descriptionTitle": "Job description",
+    "descriptionHint": "Edit the post text candidates will see. Changes save automatically.",
+    "descriptionPlaceholder": "Write the role summary, responsibilities, and requirements…",
+    "autoSave": "Autosave on",
+    "saving": "Saving…",
+    "saved": "Saved",
     "infoTitle": "Job information",
     "department": "Department",
     "location": "Location",
@@ -95,6 +106,7 @@
     "owner": "Hiring owner",
     "hiringReason": "Hiring reason",
     "applicationCount": "Application count",
+    "viewApplications": "View applications",
     "deadline": "Application deadline",
     "publishedAt": "Publish date",
     "disabilityPost": "Disability post",
@@ -105,7 +117,10 @@
   "extras": {
     "title": "Candidate criteria not shown in the post",
     "hint": "Not shown to candidates; used only for CV scoring and matching.",
-    "empty": "No hidden criteria defined for this job."
+    "empty": "No hidden criteria defined for this job.",
+    "placeholder": "e.g. Construction industry experience required; field-ready; relevant certification…",
+    "helper": "Enter criteria as lines or paragraphs.",
+    "charCount": "{count} characters"
   },
   "interviews": {
     "count": "{count} interview stages, applied in order.",

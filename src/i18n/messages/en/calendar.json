@@ -1,0 +1,59 @@
+{
+  "title": "Calendar",
+  "eyebrow": "Recruiting schedule",
+  "subtitle": "Plan interviews and job-scoped availability.",
+  "legend": {
+    "label": "Legend",
+    "interview": "Interview",
+    "interviewHint": "Scheduled meetings",
+    "availability": "Availability",
+    "availabilityHint": "Open candidate slots"
+  },
+  "controls": {
+    "prev": "Previous period",
+    "next": "Next period",
+    "today": "Today"
+  },
+  "views": {
+    "label": "Calendar view",
+    "month-grid": "Month",
+    "week": "Week",
+    "day": "Day"
+  },
+  "range": {
+    "week": "{startDay} – {endDay} {month} {year}"
+  },
+  "filters": {
+    "job": "Job filter"
+  },
+  "jobFilter": {
+    "all": "All jobs"
+  },
+  "actions": {
+    "addAvailability": "Add availability",
+    "saveSelections": "Save selections",
+    "clearSelections": "Clear selections"
+  },
+  "events": {
+    "available": "Available"
+  },
+  "availability": {
+    "title": "Job-scoped availability",
+    "description": "Save a date and time range as availability visible to candidates.",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "startTime": "Start time",
+    "endTime": "End time",
+    "allDay": "All day",
+    "allDayHint": "Shows as available across working hours (07:00–18:00).",
+    "jobs": "Jobs",
+    "jobsHint": "Defaults to all jobs. Optionally limit to selected posts.",
+    "cancel": "Cancel",
+    "submit": "Create availability",
+    "errors": {
+      "endBeforeStart": "End date cannot be before the start date.",
+      "endTimeBeforeStart": "End time must be after the start time.",
+      "jobsRequired": "Select at least one job."
+    }
+  }
+}

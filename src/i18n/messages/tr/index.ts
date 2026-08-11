@@ -1,4 +1,6 @@
+import calendar from "./calendar.json";
 import common from "./common.json";
+import dashboard from "./dashboard.json";
 import header from "./header.json";
 import jobs from "./jobs.json";
 import nav from "./nav.json";
@@ -13,6 +15,17 @@ import userMenu from "./userMenu.json";
  * tr, anahtar şeklinin kanonik kaynağıdır (bkz. src/global.d.ts); en aynı
  * namespace'leri birebir yansıtmalıdır.
  */
-const messages = { common, header, jobs, nav, notifications, search, settings, userMenu };
+const messages = {
+  calendar,
+  common,
+  dashboard,
+  header,
+  jobs,
+  nav,
+  notifications,
+  search,
+  settings,
+  userMenu,
+};
 
 export default messages;

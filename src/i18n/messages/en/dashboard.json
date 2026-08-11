@@ -1,0 +1,38 @@
+{
+  "title": "Home",
+  "eyebrow": "Overview",
+  "subtitle": "Overview of your recruiting pipeline — last 30 days.",
+  "trend": "{direction} {percent}%",
+  "trendDirection": {
+    "up": "Up",
+    "down": "Down"
+  },
+  "formats": {
+    "days": "{count}d",
+    "minutes": "{count}m",
+    "percent": "{count}%"
+  },
+  "charts": {
+    "dayLabel": "Day {day}",
+    "applications": {
+      "title": "Application Analytics",
+      "series": "Applications",
+      "ariaLabel": "Bar chart of daily applications over the last 30 days"
+    },
+    "interviews": {
+      "title": "Interview Analytics",
+      "series": "Interviews",
+      "ariaLabel": "Bar chart of daily interviews over the last 30 days"
+    }
+  },
+  "metrics": {
+    "newApplications": "New applications",
+    "activeApplications": "Active applications",
+    "offerPending": "Offers pending",
+    "avgTimeToHire": "Avg. time to hire",
+    "upcomingInterviews": "Upcoming interviews",
+    "completedInterviews": "Completed interviews",
+    "noShowRate": "No-show rate",
+    "avgInterviewDuration": "Avg. interview duration"
+  }
+}

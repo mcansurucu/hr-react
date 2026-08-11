@@ -1,5 +1,5 @@
-import { ModulePlaceholder } from "@/components/common/module-placeholder";
+import { CalendarScreen } from "@/features/calendar";
 
 export default function TakvimPage() {
-  return <ModulePlaceholder title="Takvim" />;
+  return <CalendarScreen />;
 }

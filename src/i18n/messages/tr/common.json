@@ -5,5 +5,28 @@
   "sidebarToggle": "Kenar çubuğunu aç/kapat",
   "noRecords": "Kayıt bulunamadı.",
   "moduleComingSoon": "Bu modül yakında geliştirilecek.",
-  "dashboardComingSoon": "Dashboard yakında geliştirilecek."
+  "dashboardComingSoon": "Dashboard yakında geliştirilecek.",
+  "columnHeader": {
+    "controls": "{label} sütunu — sırala veya filtrele",
+    "sort": "Sırala",
+    "sortAsc": "Küçükten büyüğe",
+    "sortDesc": "Büyükten küçüğe",
+    "filter": "Filtrele",
+    "searchPlaceholder": "Ara…",
+    "filterFor": "{label} için filtre",
+    "all": "Tümü",
+    "clear": "Sütun filtresini temizle",
+    "clearAll": "Filtreleri temizle"
+  },
+  "editor": {
+    "toolbar": "Metin biçimlendirme",
+    "placeholder": "Yazmaya başlayın…",
+    "undo": "Geri al",
+    "redo": "Yinele",
+    "bold": "Kalın",
+    "italic": "İtalik",
+    "heading": "Başlık",
+    "bulletList": "Madde listesi",
+    "orderedList": "Numaralı liste"
+  }
 }

@@ -1,5 +1,6 @@
 {
   "title": "System Settings",
+  "description": "Tenant configuration, roles, and recruiting defaults.",
   "navLabel": "Settings",
   "placeholder": "This section will be developed soon.",
   "groups": {

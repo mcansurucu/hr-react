@@ -117,7 +117,7 @@ export interface JobDetail extends Job {
   isDisabilityPost: boolean;
   /** SEO slug used to build the public candidate-facing URL. */
   slug: string;
-  /** İlan açıklama / detay — plain-text paragraphs. */
+  /** İlan açıklama / detay — editable rich text (stored as HTML or plain text). */
   description: string;
   /** Ek Özellikler — hidden scoring criteria, never shown to candidates (6.1.2). */
   hiddenCriteria: string;

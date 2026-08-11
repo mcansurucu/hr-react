@@ -28,6 +28,8 @@ export interface DataTableProps<T> {
   density?: TableDensity;
   emptyMessage?: string;
   onRowClick?: (row: T) => void;
+  /** Merged onto the outer card wrapper (e.g. strip border when nested). */
+  className?: string;
 }
 
 /**
@@ -43,6 +45,7 @@ export function DataTable<T>({
   density = "comfortable",
   emptyMessage,
   onRowClick,
+  className,
 }: DataTableProps<T>) {
   if (data.length === 0) {
     return <DataTableEmpty message={emptyMessage} />;
@@ -52,15 +55,17 @@ export function DataTable<T>({
   const lastIndex = columns.length - 1;
 
   return (
-    <div className="bg-card overflow-hidden rounded-xl border">
+    <div
+      className={cn("bg-card overflow-hidden rounded-xl border", className)}
+    >
       <Table>
         <TableHeader>
-          <TableRow className="bg-muted/60 hover:bg-muted/60 border-b">
+          <TableRow className="bg-muted/50 hover:bg-muted/50 border-b">
             {columns.map((col, i) => (
               <TableHead
                 key={col.id}
                 className={cn(
-                  "text-muted-foreground h-10 px-4 text-[13px] font-medium",
+                  "text-muted-foreground h-11 px-4 text-[13px] font-medium",
                   i === 0 && "pl-6",
                   i === lastIndex && "pr-6",
                   col.align === "right" && "text-right",

@@ -5,5 +5,28 @@
   "sidebarToggle": "Toggle sidebar",
   "noRecords": "No records found.",
   "moduleComingSoon": "This module is coming soon.",
-  "dashboardComingSoon": "The dashboard is coming soon."
+  "dashboardComingSoon": "The dashboard is coming soon.",
+  "columnHeader": {
+    "controls": "{label} column — sort or filter",
+    "sort": "Sort",
+    "sortAsc": "Ascending",
+    "sortDesc": "Descending",
+    "filter": "Filter",
+    "searchPlaceholder": "Search…",
+    "filterFor": "Filter for {label}",
+    "all": "All",
+    "clear": "Clear column filter",
+    "clearAll": "Clear filters"
+  },
+  "editor": {
+    "toolbar": "Text formatting",
+    "placeholder": "Start typing…",
+    "undo": "Undo",
+    "redo": "Redo",
+    "bold": "Bold",
+    "italic": "Italic",
+    "heading": "Heading",
+    "bulletList": "Bullet list",
+    "orderedList": "Numbered list"
+  }
 }

@@ -5,16 +5,53 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import {
+  ColumnHeaderControl,
+  type ColumnSortDirection,
+} from "@/components/common/column-header-control";
+import {
   DataTable,
   type DataTableColumn,
   type TableDensity,
 } from "@/components/common/data-table";
-import { type StatusTone } from "../constants";
+import { JOB_STATUS_ORDER, type StatusTone } from "../constants";
 import { getRemainingDays, remainingTone } from "../lib";
-import type { Job } from "../types";
+import type { Job, JobStatus } from "../types";
+import { JobApplicationCount } from "./job-application-count";
 import { JobStatusBadge } from "./job-status-badge";
 
 export type { TableDensity };
+
+export type JobsSortKey =
+  | "title"
+  | "department"
+  | "owner"
+  | "status"
+  | "applications"
+  | "remaining";
+
+export interface JobsColumnFilters {
+  title: string;
+  department: string;
+  owner: string;
+  status: JobStatus | "all";
+}
+
+export interface JobsTableProps {
+  jobs: Job[];
+  density?: TableDensity;
+  sortKey: JobsSortKey | null;
+  sortDirection: ColumnSortDirection | null;
+  onSortChange: (
+    key: JobsSortKey,
+    direction: ColumnSortDirection | null,
+  ) => void;
+  filters: JobsColumnFilters;
+  onFilterChange: <K extends keyof JobsColumnFilters>(
+    key: K,
+    value: JobsColumnFilters[K],
+  ) => void;
+  className?: string;
+}
 
 const REMAINING_TONE_TEXT: Record<StatusTone, string> = {
   success: "text-success",
@@ -27,10 +64,13 @@ const REMAINING_TONE_TEXT: Record<StatusTone, string> = {
 export function JobsTable({
   jobs,
   density = "comfortable",
-}: {
-  jobs: Job[];
-  density?: TableDensity;
-}) {
+  sortKey,
+  sortDirection,
+  onSortChange,
+  filters,
+  onFilterChange,
+  className,
+}: JobsTableProps) {
   const router = useRouter();
   const t = useTranslations("jobs");
 
@@ -40,11 +80,29 @@ export function JobsTable({
     return t("remaining.days", { count: days });
   };
 
+  const statusOptions = useMemo(
+    () =>
+      JOB_STATUS_ORDER.map((value) => ({
+        value,
+        label: t(`status.${value}`),
+      })),
+    [t],
+  );
+
   const columns = useMemo<DataTableColumn<Job>[]>(
     () => [
       {
         id: "title",
-        header: t("table.title"),
+        header: (
+          <ColumnHeaderControl
+            label={t("table.title")}
+            sortDirection={sortKey === "title" ? sortDirection : null}
+            onSortChange={(direction) => onSortChange("title", direction)}
+            textFilter={filters.title}
+            onTextFilterChange={(value) => onFilterChange("title", value)}
+            textFilterPlaceholder={t("table.filterTitle")}
+          />
+        ),
         cell: (job) => (
           <>
             {/* Real link = the keyboard-accessible path to the detail page; the
@@ -64,43 +122,81 @@ export function JobsTable({
       },
       {
         id: "department",
-        header: t("table.department"),
+        header: (
+          <ColumnHeaderControl
+            label={t("table.department")}
+            sortDirection={sortKey === "department" ? sortDirection : null}
+            onSortChange={(direction) => onSortChange("department", direction)}
+            textFilter={filters.department}
+            onTextFilterChange={(value) => onFilterChange("department", value)}
+            textFilterPlaceholder={t("table.filterDepartment")}
+          />
+        ),
         cell: (job) => job.department,
         className: "text-muted-foreground",
       },
       {
         id: "owner",
-        header: t("table.owner"),
+        header: (
+          <ColumnHeaderControl
+            label={t("table.owner")}
+            sortDirection={sortKey === "owner" ? sortDirection : null}
+            onSortChange={(direction) => onSortChange("owner", direction)}
+            textFilter={filters.owner}
+            onTextFilterChange={(value) => onFilterChange("owner", value)}
+            textFilterPlaceholder={t("table.filterOwner")}
+          />
+        ),
         cell: (job) => job.ownerName,
         className: "text-muted-foreground",
       },
       {
         id: "status",
-        header: t("table.status"),
+        header: (
+          <ColumnHeaderControl
+            label={t("table.status")}
+            sortDirection={sortKey === "status" ? sortDirection : null}
+            onSortChange={(direction) => onSortChange("status", direction)}
+            selectFilter={filters.status}
+            onSelectFilterChange={(value) =>
+              onFilterChange("status", value as JobStatus | "all")
+            }
+            selectOptions={statusOptions}
+            selectAllLabel={t("list.allStatuses")}
+          />
+        ),
         cell: (job) => <JobStatusBadge status={job.status} />,
       },
       {
         id: "applications",
-        header: t("table.applications"),
+        header: (
+          <ColumnHeaderControl
+            label={t("table.applications")}
+            align="right"
+            sortDirection={sortKey === "applications" ? sortDirection : null}
+            onSortChange={(direction) =>
+              onSortChange("applications", direction)
+            }
+          />
+        ),
         align: "right",
-        cell: (job) =>
-          job.applicationCount > 0 ? (
-            // Başvuru sayısı ayrı bir navigasyon alanıdır (wiki 6 §2.1): ilgili
-            // ilanın başvurularına gider. Row-click'i tetiklememesi için relative + z.
-            <Link
-              href={`/applications?job=${job.id}`}
-              onClick={(event) => event.stopPropagation()}
-              className="text-primary relative z-10 font-medium hover:underline focus-visible:underline focus-visible:outline-none"
-            >
-              {job.applicationCount}
-            </Link>
-          ) : (
-            <span className="text-muted-foreground">—</span>
-          ),
+        cell: (job) => (
+          <JobApplicationCount
+            jobId={job.id}
+            count={job.applicationCount}
+          />
+        ),
       },
       {
         id: "remaining",
-        header: t("table.remaining"),
+        header: (
+          <ColumnHeaderControl
+            label={t("table.remaining")}
+            align="right"
+            sortDirection={sortKey === "remaining" ? sortDirection : null}
+            onSortChange={(direction) => onSortChange("remaining", direction)}
+          />
+        ),
         align: "right",
         cell: (job) => {
           const days = getRemainingDays(job.deadline);
@@ -113,7 +209,7 @@ export function JobsTable({
       },
     ],
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [t],
+    [t, sortKey, sortDirection, filters, statusOptions, onSortChange, onFilterChange],
   );
 
   return (
@@ -124,6 +220,7 @@ export function JobsTable({
       density={density}
       emptyMessage={t("table.empty")}
       onRowClick={(job) => router.push(`/jobs/${job.id}`)}
+      className={className}
     />
   );
 }

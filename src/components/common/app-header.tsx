@@ -14,22 +14,8 @@ export async function AppHeader() {
   const t = await getTranslations();
 
   return (
-    <header className="bg-card fixed inset-x-0 top-0 z-40 flex h-(--header-height) shrink-0 items-center gap-3 border-b px-4">
+    <header className="bg-card sticky top-0 z-30 flex h-(--header-height) shrink-0 items-center gap-3 border-b px-4">
       <SidebarToggle />
-
-      <Link
-        href="/"
-        aria-label={t("header.home")}
-        className="focus-visible:ring-ring flex items-center gap-2 rounded-md font-medium transition-opacity outline-none hover:opacity-80 focus-visible:ring-2"
-      >
-        <span
-          aria-hidden="true"
-          className="bg-primary text-primary-foreground flex size-6 items-center justify-center rounded-md text-sm"
-        >
-          H
-        </span>
-        HumanOre
-      </Link>
 
       <div className="ml-auto flex items-center gap-2">
         <SearchTrigger />

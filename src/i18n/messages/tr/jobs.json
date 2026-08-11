@@ -63,7 +63,8 @@
     "openCount": "{count} açık pozisyon",
     "create": "İlan oluştur",
     "search": "İlan ara",
-    "allStatuses": "Tüm durumlar"
+    "allStatuses": "Tüm durumlar",
+    "showing": "{count} / {total} ilan"
   },
   "table": {
     "title": "İlan başlığı",
@@ -72,7 +73,12 @@
     "status": "Durum",
     "applications": "Başvuru",
     "remaining": "Kalan süre",
-    "empty": "Eşleşen ilan bulunamadı."
+    "empty": "Eşleşen ilan bulunamadı.",
+    "filterTitle": "Başlık veya referans ara…",
+    "filterDepartment": "Departman ara…",
+    "filterOwner": "Sorumlu ara…",
+    "applicationsLink": "{count} başvuruyu görüntüle",
+    "applicationsNone": "Başvuru yok"
   },
   "detail": {
     "backToList": "İlanlar",
@@ -86,6 +92,11 @@
   },
   "details": {
     "descriptionTitle": "İlan açıklaması",
+    "descriptionHint": "Adaylara gösterilecek ilan metnini düzenleyin. Değişiklikler otomatik kaydedilir.",
+    "descriptionPlaceholder": "Pozisyon özeti, sorumluluklar ve aranan nitelikleri yazın…",
+    "autoSave": "Otomatik kayıt açık",
+    "saving": "Kaydediliyor…",
+    "saved": "Kaydedildi",
     "infoTitle": "İlan bilgileri",
     "department": "Departman",
     "location": "Pozisyon konumu",
@@ -95,6 +106,7 @@
     "owner": "İşe alım sorumlusu",
     "hiringReason": "İşe alım nedeni",
     "applicationCount": "Başvuru sayısı",
+    "viewApplications": "Başvuruları gör",
     "deadline": "Son başvuru",
     "publishedAt": "Yayın tarihi",
     "disabilityPost": "Engelli ilanı",
@@ -105,7 +117,10 @@
   "extras": {
     "title": "İlanda yer almayacak aday kriterleri",
     "hint": "Adaylara gösterilmez; yalnızca CV puanlama ve eşleştirmede kullanılır.",
-    "empty": "Bu ilan için gizli kriter tanımlanmadı."
+    "empty": "Bu ilan için gizli kriter tanımlanmadı.",
+    "placeholder": "Örn. İnşaat sektörü tecrübesi zorunlu; saha çalışmasına uygunluk; ilgili sertifika…",
+    "helper": "Satır satır veya paragraf olarak kriterleri yazabilirsiniz.",
+    "charCount": "{count} karakter"
   },
   "interviews": {
     "count": "{count} mülakat aşaması, sırasıyla uygulanır.",

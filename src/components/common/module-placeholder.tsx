@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { PageContainer } from "@/components/common/page-container";
+import { PageHeader } from "@/components/common/page-header";
 
 export async function ModulePlaceholder({
   title,
@@ -12,11 +13,9 @@ export async function ModulePlaceholder({
 
   return (
     <PageContainer>
-      <h1 className="text-lg font-medium">{title}</h1>
-      <div className="bg-card mt-6 rounded-xl border p-16 text-center">
-        <p className="text-muted-foreground text-sm">
-          {description ?? t("moduleComingSoon")}
-        </p>
+      <PageHeader title={title} description={description} />
+      <div className="bg-card rounded-xl border border-dashed p-12 text-center sm:p-16">
+        <p className="text-muted-foreground text-sm">{t("moduleComingSoon")}</p>
       </div>
     </PageContainer>
   );
